@@ -699,8 +699,8 @@
       ? (currentUser.displayName || (currentUser.email ? currentUser.email.split('@')[0] : 'Học sinh'))
       : 'Học sinh PTDTNT Lào Cai';
     const className = currentUser 
-      ? (currentUser.className || 'PTDTNT THPT Lào Cai')
-      : 'Lớp 11 (Nội trú KTX)';
+      ? (currentUser.className || '12A2 (PTDTNT Lào Cai)')
+      : 'Lớp 12A2 (Nội trú KTX)';
 
     const activityEntry = {
       id: 'act_' + Date.now() + '_' + Math.random().toString(36).substr(2, 5),

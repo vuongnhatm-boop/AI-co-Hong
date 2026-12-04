@@ -669,7 +669,10 @@
 
       let localActivities = [];
       try {
-        localActivities = JSON.parse(localStorage.getItem('CHAM_ACTIVITY_LOG') || '[]');
+        localActivities = JSON.parse(localStorage.getItem('CHAM_ACTIVITY_LOG') || '[]').map(a => ({
+          ...a,
+          className: (a.className && a.className.includes('Lớp 11')) ? 'Lớp 12A2 (Nội trú KTX)' : (a.className || '12A2 (PTDTNT Lào Cai)')
+        }));
       } catch(e) { localActivities = []; }
 
       // 1. Dữ liệu Hoạt động tương tác (Activities Stream)
@@ -1076,7 +1079,7 @@
       
       studentsData.forEach(s => {
         const name = (s.displayName || 'Học sinh').replace(/,/g, ' ');
-        const cls = (s.className || '11A1').replace(/,/g, ' ');
+        const cls = (s.className || '12A2').replace(/,/g, ' ');
         const mail = (s.email || 'Khách').replace(/,/g, ' ');
         const breath = s.breathing || 0;
         const timer = s.timer || 0;
