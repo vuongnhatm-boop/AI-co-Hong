@@ -286,7 +286,7 @@
           
           <div class="ai-status-pill" id="aiStatusPill" onclick="document.getElementById('openApiKeyModalBtn').click()" style="display:inline-flex; align-items:center; gap:6px; font-size:12px; font-weight:700; padding:6px 12px; border-radius:20px; border:1px solid #10B981; background:rgba(16,185,129,0.12); color:#059669; cursor:pointer;" title="Bấm để xem hoặc đổi API Key">
             <span style="width:8px; height:8px; border-radius:50%; background:#10B981; display:inline-block;"></span>
-            <span id="aiStatusText">Gemini AI Active</span>
+            <span id="aiStatusText">AI CHẠM Trực tuyến</span>
           </div>
 
           <button class="icon-btn" id="openApiKeyModalBtn" title="Cài đặt API Key">
@@ -616,28 +616,28 @@
     </div>
   </div>
 
-  <!-- MODAL 5: CÀI ĐẶT GOOGLE GEMINI API KEY -->
+  <!-- MODAL 5: CÀI ĐẶT AI API KEY -->
   <div class="modal-overlay hidden" id="apiKeyModal">
     <div class="modal-dialog">
       <div class="modal-header">
         <div class="modal-title-group">
           <i class="fa-solid fa-key" style="color: #4A69BD;"></i>
-          <h3>Google Gemini API Key</h3>
+          <h3>Cấu hình AI API Key</h3>
         </div>
         <button class="modal-close-btn" id="closeApiKeyModal">&times;</button>
       </div>
 
       <div class="modal-body">
-        <p class="modal-intro">Khóa API dùng để kết nối trực tiếp với mô hình AI Google Gemini thông minh thế hệ mới, trò chuyện tự nhiên và giải đáp mọi câu hỏi của học sinh.</p>
+        <p class="modal-intro">Khóa API dùng để kết nối trực tiếp với mô hình AI thông minh thế hệ mới, trò chuyện tự nhiên và giải đáp mọi câu hỏi của học sinh.</p>
         
         <div style="background: #EFF6FF; border: 1px solid #BFDBFE; border-radius: var(--radius-sm); padding: 10px 12px; margin-bottom: 14px; font-size: 12px; color: #1E40AF;">
-          <i class="fa-solid fa-circle-info"></i> <strong>Chưa có API Key?</strong> 
-          <a href="https://aistudio.google.com/app/apikey" target="_blank" style="color: #2563EB; font-weight: 700; text-decoration: underline; margin-left: 4px;">Nhấp vào đây để lấy Gemini API Key miễn phí</a> (Đăng nhập bằng tài khoản Google bất kỳ, bấm <em>Get API key</em>).
+          <i class="fa-solid fa-circle-info"></i> <strong>Hệ thống đã tích hợp sẵn API Key đa luồng tốc độ cao.</strong> 
+          Bạn cũng có thể nhập thêm khóa API riêng nếu muốn.
         </div>
 
         <div style="margin-bottom: 16px;">
-          <label style="display:block; font-size:12.5px; font-weight:700; margin-bottom:6px; color:var(--text-primary);">Gemini API Key của bạn:</label>
-          <input type="password" id="apiKeyInput" style="width:100%; padding:10px 12px; border:1px solid var(--border-light); border-radius:var(--radius-sm); font-size:13px; font-family:monospace;" placeholder="Dán API Key (bắt đầu bằng AQ. hoặc AIzaSy...) vào đây">
+          <label style="display:block; font-size:12.5px; font-weight:700; margin-bottom:6px; color:var(--text-primary);">API Key của bạn:</label>
+          <input type="password" id="apiKeyInput" style="width:100%; padding:10px 12px; border:1px solid var(--border-light); border-radius:var(--radius-sm); font-size:13px; font-family:monospace;" placeholder="Dán API Key của bạn vào đây">
           <div style="display:flex; justify-content:space-between; align-items:center; margin-top:6px;">
             <span style="font-size:11px; color:var(--sage-600); font-weight:600;"><i class="fa-solid fa-shield-halved"></i> Key được lưu an toàn trên trình duyệt của bạn</span>
             <button type="button" id="toggleShowKeyBtn" style="background:none; border:none; font-size:11.5px; color:var(--text-secondary); cursor:pointer;">Hiện / Ẩn Key</button>
@@ -825,6 +825,6 @@
   <!-- Scripts ứng dụng CHẠM (v20261102_v1 - Dual API Keys Support) -->
   <script src="js/firebase-service.js?v=20261102_v1"></script>
   <script src="js/knowledge-base.js?v=20261102_v1"></script>
-  <script src="js/app.js?v=20261204_v1"></script>
+  <script src="js/app.js?v=20261204_v2"></script>
 </body>
 </html>

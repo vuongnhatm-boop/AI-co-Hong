@@ -342,7 +342,7 @@ document.addEventListener('DOMContentLoaded', () => {
           role: 'model',
           parts: [{ text: res.text }]
         });
-        updateAiBadge(true, `${provider.label} (${res.elapsedSec}s)`);
+        updateAiBadge(true, `AI CHẠM (${res.elapsedSec}s)`);
         console.log(`⚡ Phản hồi thành công qua [${provider.label} - ${res.model}] trong ${res.elapsedSec}s`);
         return { success: true, text: res.text };
       }
@@ -518,7 +518,7 @@ document.addEventListener('DOMContentLoaded', () => {
       showTyping(false);
 
       if (aiResult.success) {
-        const tag = currentOperatingMode === 'orange' ? 'Gemini AI • Bứt Phá' : 'Gemini AI • Xoa Dịu';
+        const tag = currentOperatingMode === 'orange' ? 'AI CHẠM • Bứt Phá' : 'AI CHẠM • Xoa Dịu';
         addMessage('bot', aiResult.text, tag);
       } else {
         const local = window.getLocalFallbackResponse(text, currentOperatingMode);
@@ -866,8 +866,8 @@ document.addEventListener('DOMContentLoaded', () => {
         activeApiKey = newKey;
         localStorage.setItem('CHAM_GEMINI_API_KEY', newKey);
         apiKeyModal.classList.add('hidden');
-        updateAiBadge(true, 'Gemini AI (Đã lưu Key)');
-        alert('Đã cập nhật Gemini API Key thành công!');
+        updateAiBadge(true, 'AI CHẠM (Đã lưu Key)');
+        alert('Đã cập nhật API Key thành công!');
       } else {
         alert('Vui lòng không để trống API Key.');
       }
