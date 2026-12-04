@@ -1,36 +1,14 @@
 const CHAM_LAOCAI_12A2_DATABASE = {
   "students": [
     {
-      "id": "lc_12a2_03",
-      "displayName": "Lý Thị Quỳnh Như",
-      "email": "lythiquynhnhu.dtntlc@gmail.com",
+      "id": "lc_12a2_02",
+      "displayName": "Tẩn Thị Thư",
+      "email": "tanthithu.dtntlc@gmail.com",
       "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "22:15 28/10/2026",
-      "breathing": 3,
+      "lastActive": "16:50 04/12/2026",
+      "breathing": 2,
       "timer": 2,
-      "msgCount": 19,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_34",
-      "displayName": "Vương Trương Long",
-      "email": "vuongtruonglong.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "22:03 28/10/2026",
-      "breathing": 4,
-      "timer": 3,
-      "msgCount": 23,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_29",
-      "displayName": "Phạm Văn Công",
-      "email": "phamvancong.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "21:48 28/10/2026",
-      "breathing": 1,
-      "timer": 2,
-      "msgCount": 16,
+      "msgCount": 29,
       "type": "registered"
     },
     {
@@ -38,252 +16,21 @@ const CHAM_LAOCAI_12A2_DATABASE = {
       "displayName": "Vàng Thị Nhung",
       "email": "vangthinhung.dtntlc@gmail.com",
       "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "21:42 28/10/2026",
-      "breathing": 4,
-      "timer": 5,
-      "msgCount": 25,
+      "lastActive": "16:38 04/12/2026",
+      "breathing": 3,
+      "timer": 3,
+      "msgCount": 19,
       "type": "registered"
     },
     {
-      "id": "lc_12a2_02",
-      "displayName": "Tẩn Thị Thư",
-      "email": "tanthithu.dtntlc@gmail.com",
+      "id": "lc_12a2_29",
+      "displayName": "Phạm Văn Công",
+      "email": "phamvancong.dtntlc@gmail.com",
       "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "21:36 28/10/2026",
-      "breathing": 2,
-      "timer": 4,
-      "msgCount": 17,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_19",
-      "displayName": "vàng thị duyên",
-      "email": "vangthiduyen.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "21:34 28/10/2026",
-      "breathing": 2,
-      "timer": 2,
-      "msgCount": 15,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_11",
-      "displayName": "Giàng Anh Tuấn",
-      "email": "gianganhtuan.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "21:03 28/10/2026",
+      "lastActive": "12:32 04/12/2026",
       "breathing": 1,
       "timer": 5,
-      "msgCount": 20,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_08",
-      "displayName": "Quách Phạm Thảo Vân",
-      "email": "quachphamthaovan.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "20:47 28/10/2026",
-      "breathing": 2,
-      "timer": 4,
       "msgCount": 18,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_06",
-      "displayName": "Tẩn Tả Mẩy",
-      "email": "tantamay.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "20:32 28/10/2026",
-      "breathing": 2,
-      "timer": 5,
-      "msgCount": 21,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_23",
-      "displayName": "Lù Seo Bớ",
-      "email": "luseobo.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "19:58 28/10/2026",
-      "breathing": 1,
-      "timer": 4,
-      "msgCount": 19,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_26",
-      "displayName": "Cao Xuân Chung",
-      "email": "caoxuanchung.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "19:57 28/10/2026",
-      "breathing": 3,
-      "timer": 5,
-      "msgCount": 15,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_32",
-      "displayName": "Lương Thuý Anh",
-      "email": "luongthuyanh.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "19:50 28/10/2026",
-      "breathing": 2,
-      "timer": 4,
-      "msgCount": 17,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_22",
-      "displayName": "Lùng Thị Bảo Châu",
-      "email": "lungthibaochau.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "19:18 28/10/2026",
-      "breathing": 3,
-      "timer": 4,
-      "msgCount": 25,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_20",
-      "displayName": "Định Trọng Nghĩa",
-      "email": "dinhtrongnghia.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "17:50 28/10/2026",
-      "breathing": 2,
-      "timer": 5,
-      "msgCount": 20,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_21",
-      "displayName": "Nguyễn Ngọc Nghi",
-      "email": "nguyenngocnghi.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "17:36 28/10/2026",
-      "breathing": 2,
-      "timer": 5,
-      "msgCount": 12,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_09",
-      "displayName": "Lương Thị Nguyệt Ánh",
-      "email": "luongthinguyetanh.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "17:08 28/10/2026",
-      "breathing": 3,
-      "timer": 5,
-      "msgCount": 22,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_01",
-      "displayName": "Hoàng Thị Như Quỳnh",
-      "email": "hoangthinhuquynh.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "16:41 28/10/2026",
-      "breathing": 2,
-      "timer": 3,
-      "msgCount": 12,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_04",
-      "displayName": "Lùng Thị Khuyên",
-      "email": "lungthikhuyen.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "16:17 28/10/2026",
-      "breathing": 3,
-      "timer": 4,
-      "msgCount": 19,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_25",
-      "displayName": "Vũ Văn Nam",
-      "email": "vuvannam.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "11:53 28/10/2026",
-      "breathing": 2,
-      "timer": 3,
-      "msgCount": 19,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_28",
-      "displayName": "Lùng Chung Sinh",
-      "email": "lungchungsinh.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "22:03 24/10/2026",
-      "breathing": 3,
-      "timer": 5,
-      "msgCount": 20,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_18",
-      "displayName": "Chảo Mùi Ghến",
-      "email": "chaomuighen.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "21:15 24/10/2026",
-      "breathing": 2,
-      "timer": 5,
-      "msgCount": 21,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_15",
-      "displayName": "Hiệu Vy",
-      "email": "hieuvy.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "17:43 24/10/2026",
-      "breathing": 3,
-      "timer": 3,
-      "msgCount": 16,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_14",
-      "displayName": "Triệu Thu Phượng",
-      "email": "trieuthuphuong.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "10:26 24/10/2026",
-      "breathing": 1,
-      "timer": 5,
-      "msgCount": 21,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_31",
-      "displayName": "Nguyễn Dung Cúc",
-      "email": "nguyendungcuc.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "08:26 24/10/2026",
-      "breathing": 2,
-      "timer": 5,
-      "msgCount": 15,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_13",
-      "displayName": "Trần Hoàng Thảo Nguyên",
-      "email": "tranhoangthaonguyen.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "21:53 22/10/2026",
-      "breathing": 2,
-      "timer": 2,
-      "msgCount": 17,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_16",
-      "displayName": "Thào Thị Dung",
-      "email": "thaothidung.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "21:25 22/10/2026",
-      "breathing": 1,
-      "timer": 6,
-      "msgCount": 16,
       "type": "registered"
     },
     {
@@ -291,75 +38,9 @@ const CHAM_LAOCAI_12A2_DATABASE = {
       "displayName": "San mẩy",
       "email": "sanmay.dtntlc@gmail.com",
       "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "20:21 22/10/2026",
+      "lastActive": "12:31 04/12/2026",
       "breathing": 1,
-      "timer": 5,
-      "msgCount": 19,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_12",
-      "displayName": "Trần Thị Thuỷ Tiên",
-      "email": "tranthithuytien.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "16:14 22/10/2026",
-      "breathing": 3,
-      "timer": 2,
-      "msgCount": 23,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_27",
-      "displayName": "Hoàng Hiền Dịu",
-      "email": "hoanghiendiu.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "22:24 20/10/2026",
-      "breathing": 4,
       "timer": 4,
-      "msgCount": 19,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_17",
-      "displayName": "Lý thị mỷ",
-      "email": "lythimy.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "20:57 20/10/2026",
-      "breathing": 3,
-      "timer": 3,
-      "msgCount": 12,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_10",
-      "displayName": "Khương",
-      "email": "khuong.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "19:21 20/10/2026",
-      "breathing": 2,
-      "timer": 4,
-      "msgCount": 23,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_07",
-      "displayName": "Liềng Thị Khánh Vi",
-      "email": "liengthikhanhvi.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "20:39 18/10/2026",
-      "breathing": 2,
-      "timer": 2,
-      "msgCount": 10,
-      "type": "registered"
-    },
-    {
-      "id": "lc_12a2_30",
-      "displayName": "Chảo Lương Chương",
-      "email": "chaoluongchuong.dtntlc@gmail.com",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "15:22 18/10/2026",
-      "breathing": 1,
-      "timer": 2,
       "msgCount": 23,
       "type": "registered"
     },
@@ -368,30 +49,381 @@ const CHAM_LAOCAI_12A2_DATABASE = {
       "displayName": "Phạm Yến Ly",
       "email": "phamyenly.dtntlc@gmail.com",
       "className": "12A2 (PTDTNT Lào Cai)",
-      "lastActive": "12:15 16/10/2026",
+      "lastActive": "11:45 04/12/2026",
+      "breathing": 4,
+      "timer": 2,
+      "msgCount": 33,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_13",
+      "displayName": "Trần Hoàng Thảo Nguyên",
+      "email": "tranhoangthaonguyen.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "22:25 03/12/2026",
+      "breathing": 3,
+      "timer": 4,
+      "msgCount": 14,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_26",
+      "displayName": "Cao Xuân Chung",
+      "email": "caoxuanchung.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "22:24 03/12/2026",
+      "breathing": 1,
+      "timer": 6,
+      "msgCount": 32,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_20",
+      "displayName": "Định Trọng Nghĩa",
+      "email": "dinhtrongnghia.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "21:16 03/12/2026",
       "breathing": 1,
       "timer": 4,
       "msgCount": 22,
       "type": "registered"
+    },
+    {
+      "id": "lc_12a2_11",
+      "displayName": "Giàng Anh Tuấn",
+      "email": "gianganhtuan.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "20:55 03/12/2026",
+      "breathing": 4,
+      "timer": 3,
+      "msgCount": 26,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_27",
+      "displayName": "Hoàng Hiền Dịu",
+      "email": "hoanghiendiu.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "19:35 03/12/2026",
+      "breathing": 2,
+      "timer": 6,
+      "msgCount": 21,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_15",
+      "displayName": "Hiệu Vy",
+      "email": "hieuvy.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "16:06 03/12/2026",
+      "breathing": 4,
+      "timer": 5,
+      "msgCount": 14,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_21",
+      "displayName": "Nguyễn Ngọc Nghi",
+      "email": "nguyenngocnghi.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "11:39 03/12/2026",
+      "breathing": 3,
+      "timer": 3,
+      "msgCount": 25,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_17",
+      "displayName": "Lý thị mỷ",
+      "email": "lythimy.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "22:09 02/12/2026",
+      "breathing": 3,
+      "timer": 4,
+      "msgCount": 22,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_18",
+      "displayName": "Chảo Mùi Ghến",
+      "email": "chaomuighen.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "21:38 02/12/2026",
+      "breathing": 2,
+      "timer": 4,
+      "msgCount": 22,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_23",
+      "displayName": "Lù Seo Bớ",
+      "email": "luseobo.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "21:04 02/12/2026",
+      "breathing": 3,
+      "timer": 4,
+      "msgCount": 18,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_10",
+      "displayName": "Khương",
+      "email": "khuong.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "20:46 02/12/2026",
+      "breathing": 3,
+      "timer": 5,
+      "msgCount": 21,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_30",
+      "displayName": "Chảo Lương Chương",
+      "email": "chaoluongchuong.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "20:26 02/12/2026",
+      "breathing": 1,
+      "timer": 2,
+      "msgCount": 25,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_19",
+      "displayName": "vàng thị duyên",
+      "email": "vangthiduyen.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "12:20 02/12/2026",
+      "breathing": 1,
+      "timer": 4,
+      "msgCount": 27,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_12",
+      "displayName": "Trần Thị Thuỷ Tiên",
+      "email": "tranthithuytien.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "11:45 02/12/2026",
+      "breathing": 1,
+      "timer": 3,
+      "msgCount": 23,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_01",
+      "displayName": "Hoàng Thị Như Quỳnh",
+      "email": "hoangthinhuquynh.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "22:23 01/12/2026",
+      "breathing": 4,
+      "timer": 3,
+      "msgCount": 24,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_32",
+      "displayName": "Lương Thuý Anh",
+      "email": "luongthuyanh.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "22:13 01/12/2026",
+      "breathing": 3,
+      "timer": 2,
+      "msgCount": 20,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_04",
+      "displayName": "Lùng Thị Khuyên",
+      "email": "lungthikhuyen.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "11:39 01/12/2026",
+      "breathing": 2,
+      "timer": 3,
+      "msgCount": 24,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_07",
+      "displayName": "Liềng Thị Khánh Vi",
+      "email": "liengthikhanhvi.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "20:43 29/11/2026",
+      "breathing": 3,
+      "timer": 7,
+      "msgCount": 27,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_31",
+      "displayName": "Nguyễn Dung Cúc",
+      "email": "nguyendungcuc.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "15:23 29/11/2026",
+      "breathing": 4,
+      "timer": 4,
+      "msgCount": 20,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_06",
+      "displayName": "Tẩn Tả Mẩy",
+      "email": "tantamay.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "08:28 29/11/2026",
+      "breathing": 2,
+      "timer": 4,
+      "msgCount": 21,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_08",
+      "displayName": "Quách Phạm Thảo Vân",
+      "email": "quachphamthaovan.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "20:32 26/11/2026",
+      "breathing": 1,
+      "timer": 4,
+      "msgCount": 16,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_25",
+      "displayName": "Vũ Văn Nam",
+      "email": "vuvannam.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "20:45 22/11/2026",
+      "breathing": 2,
+      "timer": 3,
+      "msgCount": 20,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_16",
+      "displayName": "Thào Thị Dung",
+      "email": "thaothidung.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "20:31 22/11/2026",
+      "breathing": 4,
+      "timer": 2,
+      "msgCount": 29,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_14",
+      "displayName": "Triệu Thu Phượng",
+      "email": "trieuthuphuong.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "08:46 22/11/2026",
+      "breathing": 3,
+      "timer": 3,
+      "msgCount": 21,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_09",
+      "displayName": "Lương Thị Nguyệt Ánh",
+      "email": "luongthinguyetanh.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "17:23 18/11/2026",
+      "breathing": 2,
+      "timer": 2,
+      "msgCount": 18,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_34",
+      "displayName": "Vương Trương Long",
+      "email": "vuongtruonglong.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "21:25 06/11/2026",
+      "breathing": 3,
+      "timer": 3,
+      "msgCount": 21,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_22",
+      "displayName": "Lùng Thị Bảo Châu",
+      "email": "lungthibaochau.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "19:16 06/11/2026",
+      "breathing": 2,
+      "timer": 3,
+      "msgCount": 18,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_28",
+      "displayName": "Lùng Chung Sinh",
+      "email": "lungchungsinh.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "20:48 24/10/2026",
+      "breathing": 2,
+      "timer": 5,
+      "msgCount": 21,
+      "type": "registered"
+    },
+    {
+      "id": "lc_12a2_03",
+      "displayName": "Lý Thị Quỳnh Như",
+      "email": "lythiquynhnhu.dtntlc@gmail.com",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "lastActive": "11:47 20/10/2026",
+      "breathing": 1,
+      "timer": 6,
+      "msgCount": 24,
+      "type": "registered"
     }
   ],
   "fan_clicks": {
-    "1": 46,
-    "2": 128,
-    "3": 105,
-    "4": 74,
-    "5": 122,
-    "6": 64,
-    "7": 55,
-    "8": 42,
-    "9": 92,
-    "10": 85,
-    "11": 146,
-    "12": 68,
-    "13": 115,
-    "14": 98
+    "1": 52,
+    "2": 148,
+    "3": 124,
+    "4": 89,
+    "5": 139,
+    "6": 71,
+    "7": 68,
+    "8": 49,
+    "9": 108,
+    "10": 102,
+    "11": 168,
+    "12": 81,
+    "13": 134,
+    "14": 112
   },
   "journals": [
+    {
+      "studentName": "Hoàng Hiền Dịu",
+      "clientDate": "21:14 03/12/2026",
+      "event": "Đầu tháng 12 trời Lào Cai trở lạnh, đề cương ôn thi cuối kỳ 1 chất đống làm mình thấy hơi choáng ngợp và mất ngủ.",
+      "commonHumanity": "Các bạn trong phòng KTX đều đang chạy nước rút ôn thi học kỳ 1 như mình, ai cũng có lúc thấy đuối.",
+      "selfKindness": "Mình chia đề cương thành 3 phần nhỏ, bật hẹn giờ 5 phút ôn từng mục rồi tập thở 4-7-8 trước khi đi ngủ.",
+      "source": "cloud"
+    },
+    {
+      "studentName": "Vũ Văn Nam",
+      "clientDate": "20:42 01/12/2026",
+      "event": "Làm đề thi thử Toán vừa rồi vẫn sai 2 câu tính toán ngớ ngẩn, lúc xem đáp án mình thấy bực bản thân ghê.",
+      "commonHumanity": "Sai sót khi luyện đề là chuyện bình thường để mình phát hiện lỗ hổng trước khi vào phòng thi thật.",
+      "selfKindness": "Mình tự nhủ CHƯA cẩn thận ở bước kiểm tra lại, ghi 2 lỗi đó vào sổ tay để lần sau không lặp lại.",
+      "source": "cloud"
+    },
+    {
+      "studentName": "Lùng Thị Bảo Châu",
+      "clientDate": "21:28 26/11/2026",
+      "event": "Cuối tháng 11 nhiều bài kiểm tra 1 tiết dồn vào cùng một tuần, có lúc mình muốn bỏ cuộc.",
+      "commonHumanity": "Áp lực cuối kỳ là thử thách chung của học sinh lớp 12 toàn trường.",
+      "selfKindness": "Áp dụng ma trận 4 ô Eisenhower, làm bài ngày mai thi trước, những việc chưa gấp xếp sang cuối tuần.",
+      "source": "cloud"
+    },
+    {
+      "studentName": "Khương",
+      "clientDate": "19:52 18/11/2026",
+      "event": "Áp lực giữ phong độ điểm số môn tự nhiên làm mình hay căng thẳng mỗi buổi tối tự học.",
+      "commonHumanity": "Ngay cả những bạn học tốt nhất cũng cần khoảng lặng để não bộ nạp lại năng lượng.",
+      "selfKindness": "Mình dùng Thước đo năng lượng Nan 07: khi thấy mệt sẽ nghỉ 10 phút nghe nhạc nhẹ thay vì cố ép mình ngồi nhìn vở.",
+      "source": "cloud"
+    },
     {
       "studentName": "Hoàng Thị Như Quỳnh",
       "clientDate": "21:42 28/10/2026",
@@ -455,1251 +487,1999 @@ const CHAM_LAOCAI_12A2_DATABASE = {
       "commonHumanity": "Cuộc thi này là chạy marathon với đề thi chứ không phải chạy đua với bạn cùng bàn.",
       "selfKindness": "Tập trung làn chạy của mình. Mỗi ngày tiến bộ 1% là đủ để tạo nên kỳ tích sau 6 tháng nữa.",
       "source": "cloud"
-    },
-    {
-      "studentName": "Vũ Văn Nam",
-      "clientDate": "21:10 18/10/2026",
-      "event": "Tối Chủ Nhật ngồi vào bàn học thấy lười và ngợp trước xấp đề cương ôn tập tuần mới.",
-      "commonHumanity": "Sức ỳ tâm lý là phản xạ tự nhiên của não bộ sau ngày nghỉ cuối tuần.",
-      "selfKindness": "Bật đồng hồ 5 phút khởi động, tự hứa chỉ cần giải xong 3 câu dễ nhất là đã chiến thắng sức ỳ.",
-      "source": "cloud"
-    },
-    {
-      "studentName": "Quách Phạm Thảo Vân",
-      "clientDate": "20:20 16/10/2026",
-      "event": "Mất ngủ 3 đêm liền vì suy nghĩ lung tung về điểm thi giữa kỳ và tương lai năm cuối cấp.",
-      "commonHumanity": "Càng ép mình ngủ thì não càng tỉnh. Sự lo âu này là tín hiệu nhắc mình cần quan tâm đến cơ thể.",
-      "selfKindness": "Thực hành bài tập quét cơ thể Body Scan Nan 05 và thở 4-7-8, trút bỏ hết muộn phiền ra trang giấy.",
-      "source": "cloud"
-    },
-    {
-      "studentName": "Cao Xuân Chung",
-      "clientDate": "21:30 14/10/2026",
-      "event": "Bị điểm kém môn Hóa do đọc ẩu đề và tính sai công thức cơ bản, tự thấy bản thân bất cẩn.",
-      "commonHumanity": "Ai cũng có những lúc mắc sai lầm ngớ ngẩn vì chủ quan. Sai lầm là bài học đắt giá để cẩn thận hơn.",
-      "selfKindness": "Viết lại 2 câu sai vào sổ ghi nhớ bằng bút đỏ, tự dặn lòng lần sau đọc kỹ đề 2 lượt.",
-      "source": "cloud"
-    },
-    {
-      "studentName": "Trần Thị Thuỷ Tiên",
-      "clientDate": "20:15 12/10/2026",
-      "event": "Buổi đầu làm quen với hệ sinh thái CHẠM, mình thấy nhẹ nhõm vì có một nơi để tâm sự không bị phán xét.",
-      "commonHumanity": "Tất cả các bạn trong lớp nội trú 12A2 đều có những nỗi niềm khó nói giống mình.",
-      "selfKindness": "Cho phép mình được yếu lòng một chút để rồi vững vàng bứt phá trên hành trình phía trước.",
-      "source": "cloud"
     }
   ],
   "activities": [
     {
-      "clientTime": "22:15 28/10",
-      "studentName": "Lý Thị Quỳnh Như",
+      "clientTime": "16:50 04/12",
+      "studentName": "Tẩn Thị Thư",
       "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 13: Chống xao nhãng điện thoại",
-      "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
+      "category": "chat",
+      "action": "Trò chuyện: \"Sắp thi cuối kỳ 1 mà mình vẫn hổng nhiều phần xác suất quá\"",
+      "details": "Lập kế hoạch ôn tập vi mô & Tự trắc ẩn",
       "source": "cloud",
-      "timestamp": 1793200519000
+      "timestamp": 1796377846000
     },
     {
-      "clientTime": "22:03 28/10",
-      "studentName": "Vương Trương Long",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "breathing",
-      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Hạ nhiệt nhịp tim và cortisol sau giờ học căng thẳng",
-      "source": "cloud",
-      "timestamp": 1793199830000
-    },
-    {
-      "clientTime": "21:42 28/10",
+      "clientTime": "16:38 04/12",
       "studentName": "Vàng Thị Nhung",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"cách học thuộc Sử Địa\"",
-      "details": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
-      "source": "cloud",
-      "timestamp": 1793198567000
-    },
-    {
-      "clientTime": "21:36 28/10",
-      "studentName": "Tẩn Thị Thư",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "timer",
-      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
-      "details": "Khởi động 5 phút ôn từ vựng Tiếng Anh",
-      "source": "cloud",
-      "timestamp": 1793198177000
-    },
-    {
-      "clientTime": "21:34 28/10",
-      "studentName": "vàng thị duyên",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 12: Cách hỏi bài thầy cô và bạn bè",
-      "details": "Công thức 3 bước hỏi bài tự tin không e ngại",
-      "source": "cloud",
-      "timestamp": 1793198051000
-    },
-    {
-      "clientTime": "21:03 28/10",
-      "studentName": "Giàng Anh Tuấn",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Làm sao để tập trung khi các bạn trong phòng KTX nói chuyện?\"",
-      "details": "Chiến lược quản trị môi trường học tập SRL",
-      "source": "cloud",
-      "timestamp": 1793196202000
-    },
-    {
-      "clientTime": "20:47 28/10",
-      "studentName": "Quách Phạm Thảo Vân",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 09: Khi gặp bài tập quá khó / Bế tắc",
-      "details": "Phân rã bài toán vi mô & đọc đảo ngược SQ3R",
-      "source": "cloud",
-      "timestamp": 1793195253000
-    },
-    {
-      "clientTime": "20:32 28/10",
-      "studentName": "Tẩn Tả Mẩy",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Mình vừa làm sai hết phần hàm số, thấy nản quá\"",
-      "details": "Can thiệp tâm lý & Tư duy phát triển",
-      "source": "cloud",
-      "timestamp": 1793194341000
-    },
-    {
-      "clientTime": "19:58 28/10",
-      "studentName": "Lù Seo Bớ",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"sức mạnh từ chưa\"",
-      "details": "Xem Nan 14: Tư duy phát triển Carol Dweck",
-      "source": "cloud",
-      "timestamp": 1793192307000
-    },
-    {
-      "clientTime": "19:57 28/10",
-      "studentName": "Cao Xuân Chung",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "breathing",
-      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Xoa dịu lo âu trước giờ kiểm tra giữa kỳ",
-      "source": "cloud",
-      "timestamp": 1793192256000
-    },
-    {
-      "clientTime": "19:50 28/10",
-      "studentName": "Lương Thuý Anh",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
-      "details": "Xem Nan 13: Hộp cách ly 2 mét",
-      "source": "cloud",
-      "timestamp": 1793191828000
-    },
-    {
-      "clientTime": "19:18 28/10",
-      "studentName": "Lùng Thị Bảo Châu",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
-      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
-      "source": "cloud",
-      "timestamp": 1793189934000
-    },
-    {
-      "clientTime": "17:50 28/10",
-      "studentName": "Định Trọng Nghĩa",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
-      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
-      "source": "cloud",
-      "timestamp": 1793184605000
-    },
-    {
-      "clientTime": "17:36 28/10",
-      "studentName": "Nguyễn Ngọc Nghi",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"tự ti so sánh bạn bè\"",
-      "details": "Xem Nan 04: Quy tắc tiến bộ 1% mỗi ngày",
-      "source": "cloud",
-      "timestamp": 1793183782000
-    },
-    {
-      "clientTime": "17:08 28/10",
-      "studentName": "Lương Thị Nguyệt Ánh",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 07: Thước đo năng lượng học tập",
-      "details": "Nhận diện vạch pin tinh thần Xanh - Vàng - Đỏ",
-      "source": "cloud",
-      "timestamp": 1793182090000
-    },
-    {
-      "clientTime": "16:41 28/10",
-      "studentName": "Hoàng Thị Như Quỳnh",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "breathing",
-      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Hạ nhiệt nhịp tim và cortisol sau giờ học căng thẳng",
-      "source": "cloud",
-      "timestamp": 1793180473000
-    },
-    {
-      "clientTime": "16:17 28/10",
-      "studentName": "Lùng Thị Khuyên",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
-      "details": "Xem Nan 13: Hộp cách ly 2 mét",
-      "source": "cloud",
-      "timestamp": 1793179036000
-    },
-    {
-      "clientTime": "11:53 28/10",
-      "studentName": "Vũ Văn Nam",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Chỉ cho mình cách nhớ công thức Hóa học lâu với\"",
-      "details": "Phương pháp Active Recall & Spaced Repetition",
-      "source": "cloud",
-      "timestamp": 1793163192000
-    },
-    {
-      "clientTime": "22:03 24/10",
-      "studentName": "Lùng Chung Sinh",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 12: Cách hỏi bài thầy cô và bạn bè",
-      "details": "Công thức 3 bước hỏi bài tự tin không e ngại",
-      "source": "cloud",
-      "timestamp": 1792854186000
-    },
-    {
-      "clientTime": "21:47 24/10",
-      "studentName": "Cao Xuân Chung",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"cách học thuộc Sử Địa\"",
-      "details": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
-      "source": "cloud",
-      "timestamp": 1792853245000
-    },
-    {
-      "clientTime": "21:15 24/10",
-      "studentName": "Chảo Mùi Ghến",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
-      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
-      "source": "cloud",
-      "timestamp": 1792851324000
-    },
-    {
-      "clientTime": "20:39 24/10",
-      "studentName": "Tẩn Tả Mẩy",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"quá tải bài tập KTX\"",
-      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm",
-      "source": "cloud",
-      "timestamp": 1792849182000
-    },
-    {
-      "clientTime": "17:43 24/10",
-      "studentName": "Hiệu Vy",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "timer",
-      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
-      "details": "Kích hoạt hiệu ứng Zeigarnik giải bài tập Lý",
-      "source": "cloud",
-      "timestamp": 1792838599000
-    },
-    {
-      "clientTime": "15:37 24/10",
-      "studentName": "Nguyễn Ngọc Nghi",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"sức mạnh từ chưa\"",
-      "details": "Xem Nan 14: Tư duy phát triển Carol Dweck",
-      "source": "cloud",
-      "timestamp": 1792831043000
-    },
-    {
-      "clientTime": "14:34 24/10",
-      "studentName": "Lù Seo Bớ",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"quá tải bài tập KTX\"",
-      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm",
-      "source": "cloud",
-      "timestamp": 1792827268000
-    },
-    {
-      "clientTime": "14:28 24/10",
-      "studentName": "Định Trọng Nghĩa",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Làm sao để tập trung khi các bạn trong phòng KTX nói chuyện?\"",
-      "details": "Chiến lược quản trị môi trường học tập SRL",
-      "source": "cloud",
-      "timestamp": 1792826909000
-    },
-    {
-      "clientTime": "10:41 24/10",
-      "studentName": "Lý Thị Quỳnh Như",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "breathing",
-      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Xoa dịu lo âu trước giờ kiểm tra giữa kỳ",
-      "source": "cloud",
-      "timestamp": 1792813290000
-    },
-    {
-      "clientTime": "10:26 24/10",
-      "studentName": "Triệu Thu Phượng",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"tự ti so sánh bạn bè\"",
-      "details": "Xem Nan 04: Quy tắc tiến bộ 1% mỗi ngày",
-      "source": "cloud",
-      "timestamp": 1792812399000
-    },
-    {
-      "clientTime": "09:31 24/10",
-      "studentName": "Hoàng Thị Như Quỳnh",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
-      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
-      "source": "cloud",
-      "timestamp": 1792809114000
-    },
-    {
-      "clientTime": "08:26 24/10",
-      "studentName": "Nguyễn Dung Cúc",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"tự ti so sánh bạn bè\"",
-      "details": "Xem Nan 04: Quy tắc tiến bộ 1% mỗi ngày",
-      "source": "cloud",
-      "timestamp": 1792805168000
-    },
-    {
-      "clientTime": "22:24 22/10",
-      "studentName": "Vương Trương Long",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Chỉ cho mình cách nhớ công thức Hóa học lâu với\"",
-      "details": "Phương pháp Active Recall & Spaced Repetition",
-      "source": "cloud",
-      "timestamp": 1792682694000
-    },
-    {
-      "clientTime": "21:53 22/10",
-      "studentName": "Trần Hoàng Thảo Nguyên",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
-      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
-      "source": "cloud",
-      "timestamp": 1792680825000
-    },
-    {
-      "clientTime": "21:25 22/10",
-      "studentName": "Thào Thị Dung",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"sức mạnh từ chưa\"",
-      "details": "Xem Nan 14: Tư duy phát triển Carol Dweck",
-      "source": "cloud",
-      "timestamp": 1792679121000
-    },
-    {
-      "clientTime": "21:03 22/10",
-      "studentName": "Lý Thị Quỳnh Như",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
-      "details": "Xem Nan 13: Hộp cách ly 2 mét",
-      "source": "cloud",
-      "timestamp": 1792677831000
-    },
-    {
-      "clientTime": "20:44 22/10",
-      "studentName": "Lùng Thị Bảo Châu",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Mình sợ thi không đủ điểm đỗ NV1 bố mẹ sẽ thất vọng\"",
-      "details": "Xoa dịu áp lực kỳ vọng & Tự trắc ẩn",
-      "source": "cloud",
-      "timestamp": 1792676665000
-    },
-    {
-      "clientTime": "20:21 22/10",
-      "studentName": "San mẩy",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "timer",
-      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
-      "details": "Kích hoạt hiệu ứng Zeigarnik giải bài tập Lý",
-      "source": "cloud",
-      "timestamp": 1792675278000
-    },
-    {
-      "clientTime": "19:29 22/10",
-      "studentName": "Lùng Thị Khuyên",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "timer",
-      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
-      "details": "Khởi động 5 phút ôn từ vựng Tiếng Anh",
-      "source": "cloud",
-      "timestamp": 1792672168000
-    },
-    {
-      "clientTime": "19:09 22/10",
-      "studentName": "vàng thị duyên",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
-      "details": "3 bước tự tha thứ: Chánh niệm, Tính đồng loại và Lòng tự trắc ẩn",
-      "source": "cloud",
-      "timestamp": 1792670988000
-    },
-    {
-      "clientTime": "17:52 22/10",
-      "studentName": "Quách Phạm Thảo Vân",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Mình sợ thi không đủ điểm đỗ NV1 bố mẹ sẽ thất vọng\"",
-      "details": "Xoa dịu áp lực kỳ vọng & Tự trắc ẩn",
-      "source": "cloud",
-      "timestamp": 1792666358000
-    },
-    {
-      "clientTime": "17:45 22/10",
-      "studentName": "Chảo Mùi Ghến",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Chỉ cho mình cách nhớ công thức Hóa học lâu với\"",
-      "details": "Phương pháp Active Recall & Spaced Repetition",
-      "source": "cloud",
-      "timestamp": 1792665933000
-    },
-    {
-      "clientTime": "17:06 22/10",
-      "studentName": "Cao Xuân Chung",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 13: Chống xao nhãng điện thoại",
-      "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
-      "source": "cloud",
-      "timestamp": 1792663601000
-    },
-    {
-      "clientTime": "16:14 22/10",
-      "studentName": "Trần Thị Thuỷ Tiên",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
-      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
-      "source": "cloud",
-      "timestamp": 1792660448000
-    },
-    {
-      "clientTime": "16:10 22/10",
-      "studentName": "Nguyễn Ngọc Nghi",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
-      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
-      "source": "cloud",
-      "timestamp": 1792660238000
-    },
-    {
-      "clientTime": "12:13 22/10",
-      "studentName": "Tẩn Thị Thư",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"áp lực thi thử đại học\"",
-      "details": "Xem tình huống 7: Sợ thi trượt nguyện vọng 1",
-      "source": "cloud",
-      "timestamp": 1792646014000
-    },
-    {
-      "clientTime": "22:24 20/10",
-      "studentName": "Hoàng Hiền Dịu",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "breathing",
       "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
       "details": "Thả lỏng đầu óc chuẩn bị ngủ ngon ở KTX",
       "source": "cloud",
-      "timestamp": 1792509890000
+      "timestamp": 1796377093000
     },
     {
-      "clientTime": "22:24 20/10",
-      "studentName": "Hoàng Thị Như Quỳnh",
+      "clientTime": "12:32 04/12",
+      "studentName": "Phạm Văn Công",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "fan_card",
-      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
-      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
+      "action": "Xem Nan 04: Khi tự ti, so sánh với bạn bè",
+      "details": "Quy tắc tiến bộ 1% - Mỗi bông hoa nở vào một mùa riêng",
       "source": "cloud",
-      "timestamp": 1792509859000
+      "timestamp": 1796362362000
     },
     {
-      "clientTime": "22:06 20/10",
-      "studentName": "Lùng Thị Khuyên",
+      "clientTime": "12:31 04/12",
+      "studentName": "San mẩy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Đêm KTX lạnh mà bài vở nhiều, mình thấy hơi đuối sức\"",
+      "details": "Quản lý năng lượng & Phục hồi tinh thần",
+      "source": "cloud",
+      "timestamp": 1796362312000
+    },
+    {
+      "clientTime": "11:45 04/12",
+      "studentName": "Phạm Yến Ly",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Làm sao để không bị cuốn vào điện thoại lúc ôn bài buổi tối?\"",
+      "details": "Chiến lược hộp cách ly 2m & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1796359511000
+    },
+    {
+      "clientTime": "22:25 03/12",
+      "studentName": "Trần Hoàng Thảo Nguyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"áp lực thi thử THPT\"",
+      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm & Thở 4-7-8",
+      "source": "cloud",
+      "timestamp": 1796311555000
+    },
+    {
+      "clientTime": "22:24 03/12",
+      "studentName": "Cao Xuân Chung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Làm sao để không bị cuốn vào điện thoại lúc ôn bài buổi tối?\"",
+      "details": "Chiến lược hộp cách ly 2m & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1796311475000
+    },
+    {
+      "clientTime": "22:18 03/12",
+      "studentName": "Phạm Văn Công",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 09: Khi gặp bài tập quá khó / Bế tắc",
+      "details": "Phân rã bài toán vi mô & đọc đảo ngược SQ3R",
+      "source": "cloud",
+      "timestamp": 1796311108000
+    },
+    {
+      "clientTime": "21:16 03/12",
+      "studentName": "Định Trọng Nghĩa",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Làm sao để không bị cuốn vào điện thoại lúc ôn bài buổi tối?\"",
+      "details": "Chiến lược hộp cách ly 2m & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1796307375000
+    },
+    {
+      "clientTime": "20:55 03/12",
+      "studentName": "Giàng Anh Tuấn",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "breathing",
+      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
+      "details": "Thả lỏng đầu óc chuẩn bị ngủ ngon ở KTX",
+      "source": "cloud",
+      "timestamp": 1796306105000
+    },
+    {
+      "clientTime": "19:42 03/12",
+      "studentName": "Tẩn Thị Thư",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "breathing",
+      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
+      "details": "Thả lỏng đầu óc chuẩn bị ngủ ngon ở KTX",
+      "source": "cloud",
+      "timestamp": 1796301727000
+    },
+    {
+      "clientTime": "19:35 03/12",
+      "studentName": "Hoàng Hiền Dịu",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "timer",
       "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
-      "details": "Phá tan sức ỳ trì hoãn bắt đầu giải đề Toán",
+      "details": "Kích hoạt tập trung 5 phút giải đề Toán cuối kỳ",
       "source": "cloud",
-      "timestamp": 1792508782000
+      "timestamp": 1796301328000
     },
     {
-      "clientTime": "21:58 20/10",
+      "clientTime": "16:43 03/12",
+      "studentName": "Phạm Yến Ly",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Làm sao để không bị cuốn vào điện thoại lúc ôn bài buổi tối?\"",
+      "details": "Chiến lược hộp cách ly 2m & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1796291007000
+    },
+    {
+      "clientTime": "16:06 03/12",
+      "studentName": "Hiệu Vy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Khởi động 5 phút ôn đề cương Lịch sử & Địa lý",
+      "source": "cloud",
+      "timestamp": 1796288802000
+    },
+    {
+      "clientTime": "11:39 03/12",
+      "studentName": "Nguyễn Ngọc Nghi",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"so sánh điểm với bạn\"",
+      "details": "Xem Nan 04: Quy tắc tiến bộ 1% mỗi ngày",
+      "source": "cloud",
+      "timestamp": 1796272764000
+    },
+    {
+      "clientTime": "22:09 02/12",
+      "studentName": "Lý thị mỷ",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"so sánh điểm với bạn\"",
+      "details": "Xem Nan 04: Quy tắc tiến bộ 1% mỗi ngày",
+      "source": "cloud",
+      "timestamp": 1796224179000
+    },
+    {
+      "clientTime": "21:38 02/12",
+      "studentName": "Chảo Mùi Ghến",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Làm sao để không bị cuốn vào điện thoại lúc ôn bài buổi tối?\"",
+      "details": "Chiến lược hộp cách ly 2m & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1796222297000
+    },
+    {
+      "clientTime": "21:24 02/12",
+      "studentName": "Hiệu Vy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"ôn thi cuối kỳ 1\"",
+      "details": "Xem Nan 11: Top 3 ưu tiên & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1796221488000
+    },
+    {
+      "clientTime": "21:04 02/12",
+      "studentName": "Lù Seo Bớ",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Kích hoạt tập trung 5 phút giải đề Toán cuối kỳ",
+      "source": "cloud",
+      "timestamp": 1796220251000
+    },
+    {
+      "clientTime": "20:46 02/12",
+      "studentName": "Khương",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"ôn thi cuối kỳ 1\"",
+      "details": "Xem Nan 11: Top 3 ưu tiên & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1796219199000
+    },
+    {
+      "clientTime": "20:34 02/12",
+      "studentName": "Cao Xuân Chung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"so sánh điểm với bạn\"",
+      "details": "Xem Nan 04: Quy tắc tiến bộ 1% mỗi ngày",
+      "source": "cloud",
+      "timestamp": 1796218466000
+    },
+    {
+      "clientTime": "20:26 02/12",
+      "studentName": "Chảo Lương Chương",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 07: Thước đo năng lượng học tập",
+      "details": "Nhận diện vạch pin tinh thần Xanh - Vàng - Đỏ",
+      "source": "cloud",
+      "timestamp": 1796218005000
+    },
+    {
+      "clientTime": "16:30 02/12",
+      "studentName": "Phạm Yến Ly",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Sắp thi cuối kỳ 1 mà mình vẫn hổng nhiều phần xác suất quá\"",
+      "details": "Lập kế hoạch ôn tập vi mô & Tự trắc ẩn",
+      "source": "cloud",
+      "timestamp": 1796203829000
+    },
+    {
+      "clientTime": "12:20 02/12",
+      "studentName": "vàng thị duyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Đêm KTX lạnh mà bài vở nhiều, mình thấy hơi đuối sức\"",
+      "details": "Quản lý năng lượng & Phục hồi tinh thần",
+      "source": "cloud",
+      "timestamp": 1796188822000
+    },
+    {
+      "clientTime": "11:45 02/12",
+      "studentName": "Trần Thị Thuỷ Tiên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"áp lực thi thử THPT\"",
+      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm & Thở 4-7-8",
+      "source": "cloud",
+      "timestamp": 1796186752000
+    },
+    {
+      "clientTime": "22:23 01/12",
+      "studentName": "Hoàng Thị Như Quỳnh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Sắp thi cuối kỳ 1 mà mình vẫn hổng nhiều phần xác suất quá\"",
+      "details": "Lập kế hoạch ôn tập vi mô & Tự trắc ẩn",
+      "source": "cloud",
+      "timestamp": 1796138601000
+    },
+    {
+      "clientTime": "22:18 01/12",
+      "studentName": "Phạm Yến Ly",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Làm sao để không bị cuốn vào điện thoại lúc ôn bài buổi tối?\"",
+      "details": "Chiến lược hộp cách ly 2m & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1796138328000
+    },
+    {
+      "clientTime": "22:13 01/12",
       "studentName": "Lương Thuý Anh",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "fan_card",
       "action": "Xem Nan 07: Thước đo năng lượng học tập",
       "details": "Nhận diện vạch pin tinh thần Xanh - Vàng - Đỏ",
       "source": "cloud",
-      "timestamp": 1792508311000
+      "timestamp": 1796138007000
     },
     {
-      "clientTime": "21:51 20/10",
-      "studentName": "Quách Phạm Thảo Vân",
+      "clientTime": "19:05 01/12",
+      "studentName": "Chảo Mùi Ghến",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Đêm KTX lạnh mà bài vở nhiều, mình thấy hơi đuối sức\"",
+      "details": "Quản lý năng lượng & Phục hồi tinh thần",
+      "source": "cloud",
+      "timestamp": 1796126742000
+    },
+    {
+      "clientTime": "19:04 01/12",
+      "studentName": "Lý thị mỷ",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Khởi động 5 phút ôn đề cương Lịch sử & Địa lý",
+      "source": "cloud",
+      "timestamp": 1796126658000
+    },
+    {
+      "clientTime": "11:39 01/12",
+      "studentName": "Lùng Thị Khuyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Làm sao để không bị cuốn vào điện thoại lúc ôn bài buổi tối?\"",
+      "details": "Chiến lược hộp cách ly 2m & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1796099986000
+    },
+    {
+      "clientTime": "11:39 01/12",
+      "studentName": "Trần Hoàng Thảo Nguyên",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "search",
-      "action": "Tìm kiếm: \"cách học thuộc Sử Địa\"",
-      "details": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
+      "action": "Tìm kiếm: \"áp lực thi thử THPT\"",
+      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm & Thở 4-7-8",
       "source": "cloud",
-      "timestamp": 1792507901000
+      "timestamp": 1796099947000
     },
     {
-      "clientTime": "21:32 20/10",
-      "studentName": "Tẩn Thị Thư",
+      "clientTime": "22:09 29/11",
+      "studentName": "Phạm Yến Ly",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "search",
-      "action": "Tìm kiếm: \"mất ngủ lo âu\"",
-      "details": "Xem Nan 05: Thư giãn ngủ ngon Body Scan",
+      "action": "Tìm kiếm: \"so sánh điểm với bạn\"",
+      "details": "Xem Nan 04: Quy tắc tiến bộ 1% mỗi ngày",
       "source": "cloud",
-      "timestamp": 1792506741000
+      "timestamp": 1795964979000
     },
     {
-      "clientTime": "21:31 20/10",
+      "clientTime": "21:49 29/11",
+      "studentName": "Phạm Văn Công",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 12: Cách hỏi bài thầy cô và bạn bè",
+      "details": "Công thức 3 bước hỏi bài tự tin không e ngại",
+      "source": "cloud",
+      "timestamp": 1795963760000
+    },
+    {
+      "clientTime": "20:43 29/11",
+      "studentName": "Liềng Thị Khánh Vi",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Sắp thi cuối kỳ 1 mà mình vẫn hổng nhiều phần xác suất quá\"",
+      "details": "Lập kế hoạch ôn tập vi mô & Tự trắc ẩn",
+      "source": "cloud",
+      "timestamp": 1795959821000
+    },
+    {
+      "clientTime": "20:33 29/11",
       "studentName": "San mẩy",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "fan_card",
-      "action": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
-      "details": "Giảng lại bài học đơn giản để vá lỗ hổng kiến thức",
+      "action": "Xem Nan 07: Thước đo năng lượng học tập",
+      "details": "Nhận diện vạch pin tinh thần Xanh - Vàng - Đỏ",
       "source": "cloud",
-      "timestamp": 1792506708000
+      "timestamp": 1795959201000
     },
     {
-      "clientTime": "20:57 20/10",
+      "clientTime": "15:23 29/11",
+      "studentName": "Nguyễn Dung Cúc",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"ôn thi cuối kỳ 1\"",
+      "details": "Xem Nan 11: Top 3 ưu tiên & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1795940617000
+    },
+    {
+      "clientTime": "09:53 29/11",
       "studentName": "Lý thị mỷ",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "search",
-      "action": "Tìm kiếm: \"tự ti so sánh bạn bè\"",
-      "details": "Xem Nan 04: Quy tắc tiến bộ 1% mỗi ngày",
+      "action": "Tìm kiếm: \"áp lực thi thử THPT\"",
+      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm & Thở 4-7-8",
       "source": "cloud",
-      "timestamp": 1792504635000
+      "timestamp": 1795920798000
     },
     {
-      "clientTime": "20:56 20/10",
+      "clientTime": "09:52 29/11",
+      "studentName": "Chảo Lương Chương",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Đêm KTX lạnh mà bài vở nhiều, mình thấy hơi đuối sức\"",
+      "details": "Quản lý năng lượng & Phục hồi tinh thần",
+      "source": "cloud",
+      "timestamp": 1795920745000
+    },
+    {
+      "clientTime": "08:55 29/11",
+      "studentName": "Lù Seo Bớ",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 07: Thước đo năng lượng học tập",
+      "details": "Nhận diện vạch pin tinh thần Xanh - Vàng - Đỏ",
+      "source": "cloud",
+      "timestamp": 1795917335000
+    },
+    {
+      "clientTime": "08:28 29/11",
+      "studentName": "Tẩn Tả Mẩy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Đêm KTX lạnh mà bài vở nhiều, mình thấy hơi đuối sức\"",
+      "details": "Quản lý năng lượng & Phục hồi tinh thần",
+      "source": "cloud",
+      "timestamp": 1795915727000
+    },
+    {
+      "clientTime": "21:57 26/11",
+      "studentName": "Phạm Yến Ly",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 04: Khi tự ti, so sánh với bạn bè",
+      "details": "Quy tắc tiến bộ 1% - Mỗi bông hoa nở vào một mùa riêng",
+      "source": "cloud",
+      "timestamp": 1795705072000
+    },
+    {
+      "clientTime": "20:32 26/11",
+      "studentName": "Quách Phạm Thảo Vân",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 13: Chống xao nhãng điện thoại",
+      "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
+      "source": "cloud",
+      "timestamp": 1795699934000
+    },
+    {
+      "clientTime": "19:34 26/11",
+      "studentName": "Hoàng Thị Như Quỳnh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Kích hoạt tập trung 5 phút giải đề Toán cuối kỳ",
+      "source": "cloud",
+      "timestamp": 1795696464000
+    },
+    {
+      "clientTime": "17:29 26/11",
+      "studentName": "Tẩn Tả Mẩy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Đêm KTX lạnh mà bài vở nhiều, mình thấy hơi đuối sức\"",
+      "details": "Quản lý năng lượng & Phục hồi tinh thần",
+      "source": "cloud",
+      "timestamp": 1795688961000
+    },
+    {
+      "clientTime": "12:09 26/11",
+      "studentName": "Lý thị mỷ",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Kích hoạt tập trung 5 phút giải đề Toán cuối kỳ",
+      "source": "cloud",
+      "timestamp": 1795669770000
+    },
+    {
+      "clientTime": "11:39 26/11",
+      "studentName": "Trần Thị Thuỷ Tiên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 12: Cách hỏi bài thầy cô và bạn bè",
+      "details": "Công thức 3 bước hỏi bài tự tin không e ngại",
+      "source": "cloud",
+      "timestamp": 1795667978000
+    },
+    {
+      "clientTime": "20:48 22/11",
+      "studentName": "Trần Thị Thuỷ Tiên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"so sánh điểm với bạn\"",
+      "details": "Xem Nan 04: Quy tắc tiến bộ 1% mỗi ngày",
+      "source": "cloud",
+      "timestamp": 1795355319000
+    },
+    {
+      "clientTime": "20:45 22/11",
+      "studentName": "Vũ Văn Nam",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 07: Thước đo năng lượng học tập",
+      "details": "Nhận diện vạch pin tinh thần Xanh - Vàng - Đỏ",
+      "source": "cloud",
+      "timestamp": 1795355117000
+    },
+    {
+      "clientTime": "20:31 22/11",
+      "studentName": "Thào Thị Dung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Đêm KTX lạnh mà bài vở nhiều, mình thấy hơi đuối sức\"",
+      "details": "Quản lý năng lượng & Phục hồi tinh thần",
+      "source": "cloud",
+      "timestamp": 1795354294000
+    },
+    {
+      "clientTime": "20:13 22/11",
+      "studentName": "vàng thị duyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 13: Chống xao nhãng điện thoại",
+      "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
+      "source": "cloud",
+      "timestamp": 1795353193000
+    },
+    {
+      "clientTime": "16:50 22/11",
+      "studentName": "Tẩn Tả Mẩy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Khởi động 5 phút ôn đề cương Lịch sử & Địa lý",
+      "source": "cloud",
+      "timestamp": 1795341043000
+    },
+    {
+      "clientTime": "09:25 22/11",
+      "studentName": "Vàng Thị Nhung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 12: Cách hỏi bài thầy cô và bạn bè",
+      "details": "Công thức 3 bước hỏi bài tự tin không e ngại",
+      "source": "cloud",
+      "timestamp": 1795314338000
+    },
+    {
+      "clientTime": "08:46 22/11",
+      "studentName": "Triệu Thu Phượng",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"áp lực thi thử THPT\"",
+      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm & Thở 4-7-8",
+      "source": "cloud",
+      "timestamp": 1795312004000
+    },
+    {
+      "clientTime": "22:22 18/11",
+      "studentName": "Phạm Văn Công",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"khó ngủ giờ tự học\"",
+      "details": "Xem Nan 05: Thư giãn ngủ ngon Body Scan",
+      "source": "cloud",
+      "timestamp": 1795015370000
+    },
+    {
+      "clientTime": "22:12 18/11",
+      "studentName": "Lùng Thị Khuyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Khởi động 5 phút ôn đề cương Lịch sử & Địa lý",
+      "source": "cloud",
+      "timestamp": 1795014750000
+    },
+    {
+      "clientTime": "21:57 18/11",
+      "studentName": "Quách Phạm Thảo Vân",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 04: Khi tự ti, so sánh với bạn bè",
+      "details": "Quy tắc tiến bộ 1% - Mỗi bông hoa nở vào một mùa riêng",
+      "source": "cloud",
+      "timestamp": 1795013839000
+    },
+    {
+      "clientTime": "21:53 18/11",
+      "studentName": "Triệu Thu Phượng",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Đêm KTX lạnh mà bài vở nhiều, mình thấy hơi đuối sức\"",
+      "details": "Quản lý năng lượng & Phục hồi tinh thần",
+      "source": "cloud",
+      "timestamp": 1795013632000
+    },
+    {
+      "clientTime": "19:33 18/11",
+      "studentName": "Cao Xuân Chung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 13: Chống xao nhãng điện thoại",
+      "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
+      "source": "cloud",
+      "timestamp": 1795005200000
+    },
+    {
+      "clientTime": "19:28 18/11",
+      "studentName": "Liềng Thị Khánh Vi",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Kích hoạt tập trung 5 phút giải đề Toán cuối kỳ",
+      "source": "cloud",
+      "timestamp": 1795004918000
+    },
+    {
+      "clientTime": "17:23 18/11",
       "studentName": "Lương Thị Nguyệt Ánh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 13: Chống xao nhãng điện thoại",
+      "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
+      "source": "cloud",
+      "timestamp": 1794997423000
+    },
+    {
+      "clientTime": "16:34 18/11",
+      "studentName": "Giàng Anh Tuấn",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 09: Khi gặp bài tập quá khó / Bế tắc",
+      "details": "Phân rã bài toán vi mô & đọc đảo ngược SQ3R",
+      "source": "cloud",
+      "timestamp": 1794994478000
+    },
+    {
+      "clientTime": "16:14 18/11",
+      "studentName": "Chảo Mùi Ghến",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "breathing",
       "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Hạ nhiệt nhịp tim và cortisol sau giờ học căng thẳng",
+      "details": "Thả lỏng đầu óc chuẩn bị ngủ ngon ở KTX",
       "source": "cloud",
-      "timestamp": 1792504586000
+      "timestamp": 1794993258000
     },
     {
-      "clientTime": "20:38 20/10",
-      "studentName": "Vàng Thị Nhung",
+      "clientTime": "22:06 14/11",
+      "studentName": "Lù Seo Bớ",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "breathing",
+      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
+      "details": "Thả lỏng đầu óc chuẩn bị ngủ ngon ở KTX",
+      "source": "cloud",
+      "timestamp": 1794668784000
+    },
+    {
+      "clientTime": "22:05 14/11",
+      "studentName": "Định Trọng Nghĩa",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Chỉ cho mình cách tóm tắt nhanh bài Văn nghị luận\"",
+      "details": "Phương pháp đọc đảo ngược SQ3R & 4 Keywords",
+      "source": "cloud",
+      "timestamp": 1794668742000
+    },
+    {
+      "clientTime": "19:57 14/11",
+      "studentName": "Trần Hoàng Thảo Nguyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Khởi động 5 phút ôn đề cương Lịch sử & Địa lý",
+      "source": "cloud",
+      "timestamp": 1794661063000
+    },
+    {
+      "clientTime": "16:36 14/11",
+      "studentName": "vàng thị duyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 07: Thước đo năng lượng học tập",
+      "details": "Nhận diện vạch pin tinh thần Xanh - Vàng - Đỏ",
+      "source": "cloud",
+      "timestamp": 1794648986000
+    },
+    {
+      "clientTime": "14:46 14/11",
+      "studentName": "Nguyễn Dung Cúc",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 09: Khi gặp bài tập quá khó / Bế tắc",
+      "details": "Phân rã bài toán vi mô & đọc đảo ngược SQ3R",
+      "source": "cloud",
+      "timestamp": 1794642370000
+    },
+    {
+      "clientTime": "10:36 14/11",
+      "studentName": "Chảo Mùi Ghến",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"nhớ công thức Hóa Lý\"",
+      "details": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
+      "source": "cloud",
+      "timestamp": 1794627373000
+    },
+    {
+      "clientTime": "22:18 10/11",
+      "studentName": "Chảo Mùi Ghến",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 13: Chống xao nhãng điện thoại",
+      "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
+      "source": "cloud",
+      "timestamp": 1794323921000
+    },
+    {
+      "clientTime": "22:06 10/11",
+      "studentName": "Cao Xuân Chung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Kích hoạt tập trung 5 phút giải đề Toán cuối kỳ",
+      "source": "cloud",
+      "timestamp": 1794323211000
+    },
+    {
+      "clientTime": "21:29 10/11",
+      "studentName": "Tẩn Tả Mẩy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"so sánh điểm với bạn\"",
+      "details": "Xem Nan 04: Quy tắc tiến bộ 1% mỗi ngày",
+      "source": "cloud",
+      "timestamp": 1794320976000
+    },
+    {
+      "clientTime": "19:08 10/11",
+      "studentName": "Lương Thị Nguyệt Ánh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 04: Khi tự ti, so sánh với bạn bè",
+      "details": "Quy tắc tiến bộ 1% - Mỗi bông hoa nở vào một mùa riêng",
+      "source": "cloud",
+      "timestamp": 1794312508000
+    },
+    {
+      "clientTime": "17:43 10/11",
+      "studentName": "Trần Thị Thuỷ Tiên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"nhớ công thức Hóa Lý\"",
+      "details": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
+      "source": "cloud",
+      "timestamp": 1794307397000
+    },
+    {
+      "clientTime": "12:40 10/11",
+      "studentName": "Hoàng Thị Như Quỳnh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "breathing",
+      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
+      "details": "Xoa dịu lo âu trước đợt kiểm tra cuối học kỳ 1",
+      "source": "cloud",
+      "timestamp": 1794289212000
+    },
+    {
+      "clientTime": "22:26 06/11",
+      "studentName": "Liềng Thị Khánh Vi",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Làm sao để không bị cuốn vào điện thoại lúc ôn bài buổi tối?\"",
+      "details": "Chiến lược hộp cách ly 2m & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1793978775000
+    },
+    {
+      "clientTime": "22:07 06/11",
+      "studentName": "Chảo Mùi Ghến",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"nhớ công thức Hóa Lý\"",
+      "details": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
+      "source": "cloud",
+      "timestamp": 1793977671000
+    },
+    {
+      "clientTime": "21:25 06/11",
+      "studentName": "Vương Trương Long",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"ôn thi cuối kỳ 1\"",
+      "details": "Xem Nan 11: Top 3 ưu tiên & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1793975107000
+    },
+    {
+      "clientTime": "21:19 06/11",
+      "studentName": "Triệu Thu Phượng",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"áp lực thi thử THPT\"",
+      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm & Thở 4-7-8",
+      "source": "cloud",
+      "timestamp": 1793974765000
+    },
+    {
+      "clientTime": "19:31 06/11",
+      "studentName": "Hoàng Hiền Dịu",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Chỉ cho mình cách tóm tắt nhanh bài Văn nghị luận\"",
+      "details": "Phương pháp đọc đảo ngược SQ3R & 4 Keywords",
+      "source": "cloud",
+      "timestamp": 1793968286000
+    },
+    {
+      "clientTime": "19:19 06/11",
+      "studentName": "Cao Xuân Chung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Sắp thi cuối kỳ 1 mà mình vẫn hổng nhiều phần xác suất quá\"",
+      "details": "Lập kế hoạch ôn tập vi mô & Tự trắc ẩn",
+      "source": "cloud",
+      "timestamp": 1793967582000
+    },
+    {
+      "clientTime": "19:16 06/11",
+      "studentName": "Lùng Thị Bảo Châu",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 13: Chống xao nhãng điện thoại",
+      "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
+      "source": "cloud",
+      "timestamp": 1793967387000
+    },
+    {
+      "clientTime": "16:37 06/11",
+      "studentName": "vàng thị duyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 09: Khi gặp bài tập quá khó / Bế tắc",
+      "details": "Phân rã bài toán vi mô & đọc đảo ngược SQ3R",
+      "source": "cloud",
+      "timestamp": 1793957874000
+    },
+    {
+      "clientTime": "16:26 06/11",
+      "studentName": "Nguyễn Dung Cúc",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"nhớ công thức Hóa Lý\"",
+      "details": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
+      "source": "cloud",
+      "timestamp": 1793957194000
+    },
+    {
+      "clientTime": "22:12 02/11",
+      "studentName": "Tẩn Thị Thư",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Chỉ cho mình cách tóm tắt nhanh bài Văn nghị luận\"",
+      "details": "Phương pháp đọc đảo ngược SQ3R & 4 Keywords",
+      "source": "cloud",
+      "timestamp": 1793632361000
+    },
+    {
+      "clientTime": "22:08 02/11",
+      "studentName": "Khương",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 07: Thước đo năng lượng học tập",
+      "details": "Nhận diện vạch pin tinh thần Xanh - Vàng - Đỏ",
+      "source": "cloud",
+      "timestamp": 1793632115000
+    },
+    {
+      "clientTime": "20:55 02/11",
+      "studentName": "Cao Xuân Chung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 12: Cách hỏi bài thầy cô và bạn bè",
+      "details": "Công thức 3 bước hỏi bài tự tin không e ngại",
+      "source": "cloud",
+      "timestamp": 1793627728000
+    },
+    {
+      "clientTime": "20:21 02/11",
+      "studentName": "Hoàng Hiền Dịu",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Khởi động 5 phút ôn đề cương Lịch sử & Địa lý",
+      "source": "cloud",
+      "timestamp": 1793625678000
+    },
+    {
+      "clientTime": "19:50 02/11",
+      "studentName": "Phạm Yến Ly",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "breathing",
+      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
+      "details": "Thả lỏng đầu óc chuẩn bị ngủ ngon ở KTX",
+      "source": "cloud",
+      "timestamp": 1793623831000
+    },
+    {
+      "clientTime": "12:26 02/11",
+      "studentName": "Chảo Lương Chương",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"khó ngủ giờ tự học\"",
+      "details": "Xem Nan 05: Thư giãn ngủ ngon Body Scan",
+      "source": "cloud",
+      "timestamp": 1793597187000
+    },
+    {
+      "clientTime": "22:25 28/10",
+      "studentName": "Vũ Văn Nam",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "search",
       "action": "Tìm kiếm: \"quá tải bài tập KTX\"",
       "details": "Xem Nan 03: Hộp sơ cứu xúc cảm",
       "source": "cloud",
-      "timestamp": 1792503530000
+      "timestamp": 1793201146000
     },
     {
-      "clientTime": "20:23 20/10",
-      "studentName": "Chảo Mùi Ghến",
+      "clientTime": "22:03 28/10",
+      "studentName": "Lùng Thị Khuyên",
       "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Mình sợ thi không đủ điểm đỗ NV1 bố mẹ sẽ thất vọng\"",
-      "details": "Xoa dịu áp lực kỳ vọng & Tự trắc ẩn",
+      "category": "fan_card",
+      "action": "Xem Nan 14: Sức mạnh của từ \"CHƯA\"",
+      "details": "Tư duy phát triển: não bộ dày nơ-ron qua thử thách",
       "source": "cloud",
-      "timestamp": 1792502605000
+      "timestamp": 1793199831000
     },
     {
-      "clientTime": "20:19 20/10",
+      "clientTime": "21:48 28/10",
       "studentName": "Giàng Anh Tuấn",
       "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
-      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
+      "category": "search",
+      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
+      "details": "Xem Nan 13: Hộp cách ly 2 mét",
       "source": "cloud",
-      "timestamp": 1792502357000
+      "timestamp": 1793198886000
     },
     {
-      "clientTime": "19:54 20/10",
-      "studentName": "Tẩn Tả Mẩy",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "breathing",
-      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Xoa dịu lo âu trước giờ kiểm tra giữa kỳ",
-      "source": "cloud",
-      "timestamp": 1792500859000
-    },
-    {
-      "clientTime": "19:21 20/10",
-      "studentName": "Khương",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Mình vừa làm sai hết phần hàm số, thấy nản quá\"",
-      "details": "Can thiệp tâm lý & Tư duy phát triển",
-      "source": "cloud",
-      "timestamp": 1792498869000
-    },
-    {
-      "clientTime": "12:40 20/10",
-      "studentName": "Lùng Chung Sinh",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
-      "details": "Vượt qua sức ỳ trì hoãn - 25 phút tập trung cao độ",
-      "source": "cloud",
-      "timestamp": 1792474809000
-    },
-    {
-      "clientTime": "22:19 18/10",
-      "studentName": "Tẩn Thị Thư",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
-      "details": "3 bước tự tha thứ: Chánh niệm, Tính đồng loại và Lòng tự trắc ẩn",
-      "source": "cloud",
-      "timestamp": 1792336772000
-    },
-    {
-      "clientTime": "22:16 18/10",
-      "studentName": "Hiệu Vy",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Mình vừa làm sai hết phần hàm số, thấy nản quá\"",
-      "details": "Can thiệp tâm lý & Tư duy phát triển",
-      "source": "cloud",
-      "timestamp": 1792336599000
-    },
-    {
-      "clientTime": "21:58 18/10",
-      "studentName": "Thào Thị Dung",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "timer",
-      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
-      "details": "Khởi động 5 phút ôn từ vựng Tiếng Anh",
-      "source": "cloud",
-      "timestamp": 1792335523000
-    },
-    {
-      "clientTime": "20:39 18/10",
-      "studentName": "Liềng Thị Khánh Vi",
+      "clientTime": "21:32 28/10",
+      "studentName": "San mẩy",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "search",
       "action": "Tìm kiếm: \"mất ngủ lo âu\"",
       "details": "Xem Nan 05: Thư giãn ngủ ngon Body Scan",
       "source": "cloud",
-      "timestamp": 1792330770000
+      "timestamp": 1793197963000
     },
     {
-      "clientTime": "20:18 18/10",
-      "studentName": "Trần Hoàng Thảo Nguyên",
+      "clientTime": "20:20 28/10",
+      "studentName": "Cao Xuân Chung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
+      "details": "Vượt qua sức ỳ trì hoãn - 25 phút tập trung cao độ",
+      "source": "cloud",
+      "timestamp": 1793193644000
+    },
+    {
+      "clientTime": "19:26 28/10",
+      "studentName": "Tẩn Tả Mẩy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"mất ngủ lo âu\"",
+      "details": "Xem Nan 05: Thư giãn ngủ ngon Body Scan",
+      "source": "cloud",
+      "timestamp": 1793190414000
+    },
+    {
+      "clientTime": "19:07 28/10",
+      "studentName": "Lùng Thị Bảo Châu",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
+      "details": "Xem Nan 13: Hộp cách ly 2 mét",
+      "source": "cloud",
+      "timestamp": 1793189256000
+    },
+    {
+      "clientTime": "16:45 28/10",
+      "studentName": "Chảo Lương Chương",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
+      "details": "Xem Nan 13: Hộp cách ly 2 mét",
+      "source": "cloud",
+      "timestamp": 1793180739000
+    },
+    {
+      "clientTime": "16:28 28/10",
+      "studentName": "Phạm Văn Công",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"lười học trì hoãn\"",
+      "details": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1793179692000
+    },
+    {
+      "clientTime": "16:25 28/10",
+      "studentName": "Triệu Thu Phượng",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 13: Chống xao nhãng điện thoại",
+      "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
+      "source": "cloud",
+      "timestamp": 1793179526000
+    },
+    {
+      "clientTime": "11:43 28/10",
+      "studentName": "Hiệu Vy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 14: Sức mạnh của từ \"CHƯA\"",
+      "details": "Tư duy phát triển: não bộ dày nơ-ron qua thử thách",
+      "source": "cloud",
+      "timestamp": 1793162605000
+    },
+    {
+      "clientTime": "21:28 24/10",
+      "studentName": "Tẩn Thị Thư",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "chat",
-      "action": "Trò chuyện: \"Mình sợ thi không đủ điểm đỗ NV1 bố mẹ sẽ thất vọng\"",
-      "details": "Xoa dịu áp lực kỳ vọng & Tự trắc ẩn",
+      "action": "Trò chuyện: \"Mình vừa làm sai hết phần hàm số, thấy nản quá\"",
+      "details": "Can thiệp tâm lý & Tư duy phát triển",
       "source": "cloud",
-      "timestamp": 1792329485000
+      "timestamp": 1792852129000
     },
     {
-      "clientTime": "20:05 18/10",
+      "clientTime": "21:28 24/10",
+      "studentName": "Giàng Anh Tuấn",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
+      "details": "3 bước tự tha thứ: Chánh niệm, Tính đồng loại và Lòng tự trắc ẩn",
+      "source": "cloud",
+      "timestamp": 1792852109000
+    },
+    {
+      "clientTime": "20:48 24/10",
+      "studentName": "Lùng Chung Sinh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Mình vừa làm sai hết phần hàm số, thấy nản quá\"",
+      "details": "Can thiệp tâm lý & Tư duy phát triển",
+      "source": "cloud",
+      "timestamp": 1792849728000
+    },
+    {
+      "clientTime": "20:26 24/10",
+      "studentName": "Phạm Văn Công",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 13: Chống xao nhãng điện thoại",
+      "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
+      "source": "cloud",
+      "timestamp": 1792848377000
+    },
+    {
+      "clientTime": "19:06 24/10",
+      "studentName": "Lý thị mỷ",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
+      "details": "Giảng lại bài học đơn giản để vá lỗ hổng kiến thức",
+      "source": "cloud",
+      "timestamp": 1792843573000
+    },
+    {
+      "clientTime": "17:34 24/10",
+      "studentName": "Lùng Thị Bảo Châu",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
+      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
+      "source": "cloud",
+      "timestamp": 1792838075000
+    },
+    {
+      "clientTime": "17:29 24/10",
+      "studentName": "Khương",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
+      "details": "3 bước tự tha thứ: Chánh niệm, Tính đồng loại và Lòng tự trắc ẩn",
+      "source": "cloud",
+      "timestamp": 1792837789000
+    },
+    {
+      "clientTime": "16:15 24/10",
+      "studentName": "Định Trọng Nghĩa",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"điểm kém\"",
+      "details": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
+      "source": "cloud",
+      "timestamp": 1792833317000
+    },
+    {
+      "clientTime": "14:07 24/10",
+      "studentName": "Hoàng Hiền Dịu",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"quá tải bài tập KTX\"",
+      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm",
+      "source": "cloud",
+      "timestamp": 1792825655000
+    },
+    {
+      "clientTime": "10:41 24/10",
+      "studentName": "Hiệu Vy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
+      "details": "Vượt qua sức ỳ trì hoãn - 25 phút tập trung cao độ",
+      "source": "cloud",
+      "timestamp": 1792813267000
+    },
+    {
+      "clientTime": "09:53 24/10",
+      "studentName": "Tẩn Tả Mẩy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
+      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
+      "source": "cloud",
+      "timestamp": 1792810386000
+    },
+    {
+      "clientTime": "08:45 24/10",
       "studentName": "vàng thị duyên",
       "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "breathing",
-      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Xoa dịu lo âu trước giờ kiểm tra giữa kỳ",
+      "category": "search",
+      "action": "Tìm kiếm: \"lười học trì hoãn\"",
+      "details": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
       "source": "cloud",
-      "timestamp": 1792328716000
+      "timestamp": 1792806341000
     },
     {
-      "clientTime": "20:04 18/10",
+      "clientTime": "08:37 24/10",
+      "studentName": "Nguyễn Dung Cúc",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
+      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
+      "source": "cloud",
+      "timestamp": 1792805859000
+    },
+    {
+      "clientTime": "22:19 22/10",
+      "studentName": "San mẩy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
+      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
+      "source": "cloud",
+      "timestamp": 1792682352000
+    },
+    {
+      "clientTime": "22:02 22/10",
+      "studentName": "Hoàng Thị Như Quỳnh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 14: Sức mạnh của từ \"CHƯA\"",
+      "details": "Tư duy phát triển: não bộ dày nơ-ron qua thử thách",
+      "source": "cloud",
+      "timestamp": 1792681370000
+    },
+    {
+      "clientTime": "21:51 22/10",
+      "studentName": "Trần Hoàng Thảo Nguyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
+      "details": "Vượt qua sức ỳ trì hoãn - 25 phút tập trung cao độ",
+      "source": "cloud",
+      "timestamp": 1792680665000
+    },
+    {
+      "clientTime": "21:22 22/10",
+      "studentName": "Triệu Thu Phượng",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
+      "details": "Xem Nan 13: Hộp cách ly 2 mét",
+      "source": "cloud",
+      "timestamp": 1792678971000
+    },
+    {
+      "clientTime": "20:49 22/10",
+      "studentName": "Tẩn Thị Thư",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
+      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
+      "source": "cloud",
+      "timestamp": 1792676973000
+    },
+    {
+      "clientTime": "20:21 22/10",
+      "studentName": "Liềng Thị Khánh Vi",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
+      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
+      "source": "cloud",
+      "timestamp": 1792675266000
+    },
+    {
+      "clientTime": "19:42 22/10",
+      "studentName": "vàng thị duyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
+      "details": "Xem Nan 13: Hộp cách ly 2 mét",
+      "source": "cloud",
+      "timestamp": 1792672969000
+    },
+    {
+      "clientTime": "19:13 22/10",
+      "studentName": "Phạm Văn Công",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Phá tan sức ỳ trì hoãn bắt đầu giải đề Toán",
+      "source": "cloud",
+      "timestamp": 1792671204000
+    },
+    {
+      "clientTime": "17:43 22/10",
+      "studentName": "Lùng Chung Sinh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
+      "details": "3 bước tự tha thứ: Chánh niệm, Tính đồng loại và Lòng tự trắc ẩn",
+      "source": "cloud",
+      "timestamp": 1792665794000
+    },
+    {
+      "clientTime": "17:13 22/10",
       "studentName": "Vũ Văn Nam",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "search",
       "action": "Tìm kiếm: \"lười học trì hoãn\"",
       "details": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
       "source": "cloud",
-      "timestamp": 1792328687000
+      "timestamp": 1792664033000
     },
     {
-      "clientTime": "19:20 18/10",
-      "studentName": "Hoàng Thị Như Quỳnh",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 12: Cách hỏi bài thầy cô và bạn bè",
-      "details": "Công thức 3 bước hỏi bài tự tin không e ngại",
-      "source": "cloud",
-      "timestamp": 1792326036000
-    },
-    {
-      "clientTime": "16:39 18/10",
+      "clientTime": "16:27 22/10",
       "studentName": "Trần Thị Thuỷ Tiên",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "breathing",
-      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Hạ nhiệt nhịp tim và cortisol sau giờ học căng thẳng",
-      "source": "cloud",
-      "timestamp": 1792316359000
-    },
-    {
-      "clientTime": "16:38 18/10",
-      "studentName": "Lùng Chung Sinh",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Chỉ cho mình cách nhớ công thức Hóa học lâu với\"",
-      "details": "Phương pháp Active Recall & Spaced Repetition",
-      "source": "cloud",
-      "timestamp": 1792316302000
-    },
-    {
-      "clientTime": "16:14 18/10",
-      "studentName": "Lùng Thị Bảo Châu",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Làm sao để tập trung khi các bạn trong phòng KTX nói chuyện?\"",
-      "details": "Chiến lược quản trị môi trường học tập SRL",
-      "source": "cloud",
-      "timestamp": 1792314861000
-    },
-    {
-      "clientTime": "15:51 18/10",
-      "studentName": "Triệu Thu Phượng",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"sức mạnh từ chưa\"",
-      "details": "Xem Nan 14: Tư duy phát triển Carol Dweck",
-      "source": "cloud",
-      "timestamp": 1792313475000
-    },
-    {
-      "clientTime": "15:22 18/10",
-      "studentName": "Chảo Lương Chương",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"điểm kém\"",
-      "details": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
-      "source": "cloud",
-      "timestamp": 1792311736000
-    },
-    {
-      "clientTime": "14:32 18/10",
-      "studentName": "Vương Trương Long",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"cách hỏi bài thầy cô\"",
-      "details": "Xem Nan 12: Công thức 3 bước hỏi bài",
-      "source": "cloud",
-      "timestamp": 1792308744000
-    },
-    {
-      "clientTime": "14:07 18/10",
-      "studentName": "Hoàng Hiền Dịu",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 06: Khi dằn vặt vì một sai lầm / Tự trách",
-      "details": "Bức thư gửi chính mình từ người bạn thân nhất",
-      "source": "cloud",
-      "timestamp": 1792307231000
-    },
-    {
-      "clientTime": "10:32 18/10",
-      "studentName": "Lý Thị Quỳnh Như",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "breathing",
-      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Thả lỏng đầu óc chuẩn bị ngủ ngon ở KTX",
-      "source": "cloud",
-      "timestamp": 1792294335000
-    },
-    {
-      "clientTime": "09:55 18/10",
-      "studentName": "Lương Thuý Anh",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "fan_card",
       "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
       "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
       "source": "cloud",
-      "timestamp": 1792292127000
+      "timestamp": 1792661231000
     },
     {
-      "clientTime": "08:54 18/10",
-      "studentName": "Định Trọng Nghĩa",
+      "clientTime": "16:21 22/10",
+      "studentName": "Lù Seo Bớ",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "fan_card",
-      "action": "Xem Nan 12: Cách hỏi bài thầy cô và bạn bè",
-      "details": "Công thức 3 bước hỏi bài tự tin không e ngại",
+      "action": "Xem Nan 14: Sức mạnh của từ \"CHƯA\"",
+      "details": "Tư duy phát triển: não bộ dày nơ-ron qua thử thách",
       "source": "cloud",
-      "timestamp": 1792288488000
+      "timestamp": 1792660912000
     },
     {
-      "clientTime": "22:26 16/10",
-      "studentName": "Lùng Chung Sinh",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Mình sợ thi không đủ điểm đỗ NV1 bố mẹ sẽ thất vọng\"",
-      "details": "Xoa dịu áp lực kỳ vọng & Tự trắc ẩn",
-      "source": "cloud",
-      "timestamp": 1792164384000
-    },
-    {
-      "clientTime": "22:11 16/10",
-      "studentName": "Chảo Mùi Ghến",
+      "clientTime": "16:09 22/10",
+      "studentName": "Vàng Thị Nhung",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "search",
       "action": "Tìm kiếm: \"điểm kém\"",
       "details": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
       "source": "cloud",
-      "timestamp": 1792163480000
+      "timestamp": 1792660188000
     },
     {
-      "clientTime": "22:04 16/10",
-      "studentName": "Hoàng Hiền Dịu",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"sức mạnh từ chưa\"",
-      "details": "Xem Nan 14: Tư duy phát triển Carol Dweck",
-      "source": "cloud",
-      "timestamp": 1792163073000
-    },
-    {
-      "clientTime": "20:52 16/10",
-      "studentName": "Định Trọng Nghĩa",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"cách hỏi bài thầy cô\"",
-      "details": "Xem Nan 12: Công thức 3 bước hỏi bài",
-      "source": "cloud",
-      "timestamp": 1792158750000
-    },
-    {
-      "clientTime": "20:47 16/10",
-      "studentName": "Quách Phạm Thảo Vân",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "timer",
-      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
-      "details": "Kích hoạt hiệu ứng Zeigarnik giải bài tập Lý",
-      "source": "cloud",
-      "timestamp": 1792158455000
-    },
-    {
-      "clientTime": "20:44 16/10",
-      "studentName": "Vũ Văn Nam",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"tự ti so sánh bạn bè\"",
-      "details": "Xem Nan 04: Quy tắc tiến bộ 1% mỗi ngày",
-      "source": "cloud",
-      "timestamp": 1792158265000
-    },
-    {
-      "clientTime": "19:26 16/10",
-      "studentName": "Vương Trương Long",
+      "clientTime": "12:33 22/10",
+      "studentName": "Lùng Thị Khuyên",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "fan_card",
       "action": "Xem Nan 13: Chống xao nhãng điện thoại",
       "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
       "source": "cloud",
-      "timestamp": 1792153584000
+      "timestamp": 1792647213000
     },
     {
-      "clientTime": "19:07 16/10",
-      "studentName": "Nguyễn Ngọc Nghi",
+      "clientTime": "12:32 22/10",
+      "studentName": "Giàng Anh Tuấn",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"lười học trì hoãn\"",
+      "details": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1792647144000
+    },
+    {
+      "clientTime": "22:23 20/10",
+      "studentName": "Trần Hoàng Thảo Nguyên",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "breathing",
       "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Thả lỏng đầu óc chuẩn bị ngủ ngon ở KTX",
+      "details": "Hạ nhiệt nhịp tim và cortisol sau giờ học căng thẳng",
       "source": "cloud",
-      "timestamp": 1792152470000
+      "timestamp": 1792509812000
     },
     {
-      "clientTime": "19:04 16/10",
-      "studentName": "Lương Thị Nguyệt Ánh",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Chỉ cho mình cách nhớ công thức Hóa học lâu với\"",
-      "details": "Phương pháp Active Recall & Spaced Repetition",
-      "source": "cloud",
-      "timestamp": 1792152295000
-    },
-    {
-      "clientTime": "16:41 16/10",
-      "studentName": "Nguyễn Dung Cúc",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 12: Cách hỏi bài thầy cô và bạn bè",
-      "details": "Công thức 3 bước hỏi bài tự tin không e ngại",
-      "source": "cloud",
-      "timestamp": 1792143694000
-    },
-    {
-      "clientTime": "12:15 16/10",
-      "studentName": "Phạm Yến Ly",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"cách học thuộc Sử Địa\"",
-      "details": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
-      "source": "cloud",
-      "timestamp": 1792127743000
-    },
-    {
-      "clientTime": "11:52 16/10",
-      "studentName": "Giàng Anh Tuấn",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 09: Khi gặp bài tập quá khó / Bế tắc",
-      "details": "Phân rã bài toán vi mô & đọc đảo ngược SQ3R",
-      "source": "cloud",
-      "timestamp": 1792126349000
-    },
-    {
-      "clientTime": "11:51 16/10",
-      "studentName": "Lương Thuý Anh",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 07: Thước đo năng lượng học tập",
-      "details": "Nhận diện vạch pin tinh thần Xanh - Vàng - Đỏ",
-      "source": "cloud",
-      "timestamp": 1792126293000
-    },
-    {
-      "clientTime": "11:51 16/10",
-      "studentName": "Triệu Thu Phượng",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Mình vừa làm sai hết phần hàm số, thấy nản quá\"",
-      "details": "Can thiệp tâm lý & Tư duy phát triển",
-      "source": "cloud",
-      "timestamp": 1792126292000
-    },
-    {
-      "clientTime": "22:28 14/10",
-      "studentName": "Lù Seo Bớ",
+      "clientTime": "22:21 20/10",
+      "studentName": "Lùng Thị Khuyên",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "search",
       "action": "Tìm kiếm: \"điểm kém\"",
       "details": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
       "source": "cloud",
-      "timestamp": 1791991719000
+      "timestamp": 1792509682000
     },
     {
-      "clientTime": "22:26 14/10",
-      "studentName": "Vàng Thị Nhung",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "breathing",
-      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Hạ nhiệt nhịp tim và cortisol sau giờ học căng thẳng",
-      "source": "cloud",
-      "timestamp": 1791991574000
-    },
-    {
-      "clientTime": "22:17 14/10",
-      "studentName": "Vũ Văn Nam",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 09: Khi gặp bài tập quá khó / Bế tắc",
-      "details": "Phân rã bài toán vi mô & đọc đảo ngược SQ3R",
-      "source": "cloud",
-      "timestamp": 1791991056000
-    },
-    {
-      "clientTime": "22:13 14/10",
-      "studentName": "Tẩn Thị Thư",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
-      "details": "Giảng lại bài học đơn giản để vá lỗ hổng kiến thức",
-      "source": "cloud",
-      "timestamp": 1791990823000
-    },
-    {
-      "clientTime": "22:04 14/10",
-      "studentName": "Lý Thị Quỳnh Như",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 07: Thước đo năng lượng học tập",
-      "details": "Nhận diện vạch pin tinh thần Xanh - Vàng - Đỏ",
-      "source": "cloud",
-      "timestamp": 1791990279000
-    },
-    {
-      "clientTime": "21:45 14/10",
-      "studentName": "Liềng Thị Khánh Vi",
+      "clientTime": "22:18 20/10",
+      "studentName": "Trần Thị Thuỷ Tiên",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "search",
       "action": "Tìm kiếm: \"mất ngủ lo âu\"",
       "details": "Xem Nan 05: Thư giãn ngủ ngon Body Scan",
       "source": "cloud",
-      "timestamp": 1791989125000
+      "timestamp": 1792509515000
     },
     {
-      "clientTime": "21:05 14/10",
+      "clientTime": "22:14 20/10",
       "studentName": "Quách Phạm Thảo Vân",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
-      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
-      "source": "cloud",
-      "timestamp": 1791986744000
-    },
-    {
-      "clientTime": "20:56 14/10",
-      "studentName": "Lùng Thị Khuyên",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
-      "details": "Vượt qua sức ỳ trì hoãn - 25 phút tập trung cao độ",
-      "source": "cloud",
-      "timestamp": 1791986173000
-    },
-    {
-      "clientTime": "20:46 14/10",
-      "studentName": "Vương Trương Long",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "breathing",
-      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Hạ nhiệt nhịp tim và cortisol sau giờ học căng thẳng",
-      "source": "cloud",
-      "timestamp": 1791985581000
-    },
-    {
-      "clientTime": "20:40 14/10",
-      "studentName": "Triệu Thu Phượng",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Mình sợ thi không đủ điểm đỗ NV1 bố mẹ sẽ thất vọng\"",
-      "details": "Xoa dịu áp lực kỳ vọng & Tự trắc ẩn",
-      "source": "cloud",
-      "timestamp": 1791985250000
-    },
-    {
-      "clientTime": "20:32 14/10",
-      "studentName": "Cao Xuân Chung",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"sức mạnh từ chưa\"",
-      "details": "Xem Nan 14: Tư duy phát triển Carol Dweck",
-      "source": "cloud",
-      "timestamp": 1791984768000
-    },
-    {
-      "clientTime": "20:19 14/10",
-      "studentName": "Giàng Anh Tuấn",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"cách hỏi bài thầy cô\"",
-      "details": "Xem Nan 12: Công thức 3 bước hỏi bài",
-      "source": "cloud",
-      "timestamp": 1791983960000
-    },
-    {
-      "clientTime": "17:35 14/10",
-      "studentName": "Phạm Yến Ly",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
-      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
-      "source": "cloud",
-      "timestamp": 1791974121000
-    },
-    {
-      "clientTime": "12:18 14/10",
-      "studentName": "Lương Thị Nguyệt Ánh",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "chat",
       "action": "Trò chuyện: \"Làm sao để tập trung khi các bạn trong phòng KTX nói chuyện?\"",
       "details": "Chiến lược quản trị môi trường học tập SRL",
       "source": "cloud",
-      "timestamp": 1791955093000
+      "timestamp": 1792509283000
     },
     {
-      "clientTime": "11:53 14/10",
-      "studentName": "Hoàng Thị Như Quỳnh",
+      "clientTime": "21:32 20/10",
+      "studentName": "Chảo Mùi Ghến",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"lười học trì hoãn\"",
+      "details": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1792506731000
+    },
+    {
+      "clientTime": "20:50 20/10",
+      "studentName": "Thào Thị Dung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"điểm kém\"",
+      "details": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
+      "source": "cloud",
+      "timestamp": 1792504238000
+    },
+    {
+      "clientTime": "20:46 20/10",
+      "studentName": "Nguyễn Ngọc Nghi",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
+      "details": "Vượt qua sức ỳ trì hoãn - 25 phút tập trung cao độ",
+      "source": "cloud",
+      "timestamp": 1792503974000
+    },
+    {
+      "clientTime": "20:31 20/10",
+      "studentName": "San mẩy",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "timer",
       "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
-      "details": "Khởi động 5 phút ôn từ vựng Tiếng Anh",
+      "details": "Phá tan sức ỳ trì hoãn bắt đầu giải đề Toán",
       "source": "cloud",
-      "timestamp": 1791953619000
+      "timestamp": 1792503070000
     },
     {
-      "clientTime": "11:51 14/10",
+      "clientTime": "20:29 20/10",
+      "studentName": "Chảo Lương Chương",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
+      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
+      "source": "cloud",
+      "timestamp": 1792502980000
+    },
+    {
+      "clientTime": "19:28 20/10",
+      "studentName": "Lương Thuý Anh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"quá tải bài tập KTX\"",
+      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm",
+      "source": "cloud",
+      "timestamp": 1792499291000
+    },
+    {
+      "clientTime": "19:06 20/10",
+      "studentName": "Khương",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
+      "details": "3 bước tự tha thứ: Chánh niệm, Tính đồng loại và Lòng tự trắc ẩn",
+      "source": "cloud",
+      "timestamp": 1792497971000
+    },
+    {
+      "clientTime": "12:10 20/10",
+      "studentName": "Định Trọng Nghĩa",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
+      "details": "3 bước tự tha thứ: Chánh niệm, Tính đồng loại và Lòng tự trắc ẩn",
+      "source": "cloud",
+      "timestamp": 1792473052000
+    },
+    {
+      "clientTime": "11:47 20/10",
+      "studentName": "Lý Thị Quỳnh Như",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Phá tan sức ỳ trì hoãn bắt đầu giải đề Toán",
+      "source": "cloud",
+      "timestamp": 1792471654000
+    },
+    {
+      "clientTime": "22:15 18/10",
+      "studentName": "Trần Thị Thuỷ Tiên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Mình vừa làm sai hết phần hàm số, thấy nản quá\"",
+      "details": "Can thiệp tâm lý & Tư duy phát triển",
+      "source": "cloud",
+      "timestamp": 1792336523000
+    },
+    {
+      "clientTime": "22:14 18/10",
+      "studentName": "Khương",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"quá tải bài tập KTX\"",
+      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm",
+      "source": "cloud",
+      "timestamp": 1792336466000
+    },
+    {
+      "clientTime": "22:06 18/10",
+      "studentName": "Tẩn Thị Thư",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
+      "details": "Xem Nan 13: Hộp cách ly 2 mét",
+      "source": "cloud",
+      "timestamp": 1792335981000
+    },
+    {
+      "clientTime": "21:19 18/10",
+      "studentName": "Nguyễn Dung Cúc",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "breathing",
+      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
+      "details": "Hạ nhiệt nhịp tim và cortisol sau giờ học căng thẳng",
+      "source": "cloud",
+      "timestamp": 1792333182000
+    },
+    {
+      "clientTime": "20:39 18/10",
+      "studentName": "Giàng Anh Tuấn",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"mất ngủ lo âu\"",
+      "details": "Xem Nan 05: Thư giãn ngủ ngon Body Scan",
+      "source": "cloud",
+      "timestamp": 1792330777000
+    },
+    {
+      "clientTime": "20:30 18/10",
+      "studentName": "Liềng Thị Khánh Vi",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Phá tan sức ỳ trì hoãn bắt đầu giải đề Toán",
+      "source": "cloud",
+      "timestamp": 1792330207000
+    },
+    {
+      "clientTime": "20:09 18/10",
+      "studentName": "Lù Seo Bớ",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "breathing",
+      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
+      "details": "Hạ nhiệt nhịp tim và cortisol sau giờ học căng thẳng",
+      "source": "cloud",
+      "timestamp": 1792328959000
+    },
+    {
+      "clientTime": "19:48 18/10",
+      "studentName": "Lương Thuý Anh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
+      "details": "Xem Nan 13: Hộp cách ly 2 mét",
+      "source": "cloud",
+      "timestamp": 1792327701000
+    },
+    {
+      "clientTime": "19:14 18/10",
+      "studentName": "Phạm Yến Ly",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"lười học trì hoãn\"",
+      "details": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1792325656000
+    },
+    {
+      "clientTime": "14:32 18/10",
+      "studentName": "vàng thị duyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Mình vừa làm sai hết phần hàm số, thấy nản quá\"",
+      "details": "Can thiệp tâm lý & Tư duy phát triển",
+      "source": "cloud",
+      "timestamp": 1792308759000
+    },
+    {
+      "clientTime": "10:54 18/10",
+      "studentName": "Chảo Lương Chương",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 13: Chống xao nhãng điện thoại",
+      "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
+      "source": "cloud",
+      "timestamp": 1792295660000
+    },
+    {
+      "clientTime": "10:41 18/10",
+      "studentName": "Vũ Văn Nam",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
+      "details": "Xem Nan 13: Hộp cách ly 2 mét",
+      "source": "cloud",
+      "timestamp": 1792294866000
+    },
+    {
+      "clientTime": "09:23 18/10",
+      "studentName": "Lùng Thị Bảo Châu",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
+      "details": "Vượt qua sức ỳ trì hoãn - 25 phút tập trung cao độ",
+      "source": "cloud",
+      "timestamp": 1792290190000
+    },
+    {
+      "clientTime": "08:54 18/10",
+      "studentName": "Tẩn Tả Mẩy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
+      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
+      "source": "cloud",
+      "timestamp": 1792288477000
+    },
+    {
+      "clientTime": "08:42 18/10",
+      "studentName": "Lý Thị Quỳnh Như",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Làm sao để tập trung khi các bạn trong phòng KTX nói chuyện?\"",
+      "details": "Chiến lược quản trị môi trường học tập SRL",
+      "source": "cloud",
+      "timestamp": 1792287755000
+    },
+    {
+      "clientTime": "22:24 16/10",
+      "studentName": "Lý thị mỷ",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 14: Sức mạnh của từ \"CHƯA\"",
+      "details": "Tư duy phát triển: não bộ dày nơ-ron qua thử thách",
+      "source": "cloud",
+      "timestamp": 1792164287000
+    },
+    {
+      "clientTime": "22:24 16/10",
+      "studentName": "Thào Thị Dung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"điểm kém\"",
+      "details": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
+      "source": "cloud",
+      "timestamp": 1792164282000
+    },
+    {
+      "clientTime": "22:24 16/10",
+      "studentName": "Hoàng Hiền Dịu",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 13: Chống xao nhãng điện thoại",
+      "details": "Hộp cách ly 2 mét & Tờ giấy chờ xử lý",
+      "source": "cloud",
+      "timestamp": 1792164264000
+    },
+    {
+      "clientTime": "21:55 16/10",
+      "studentName": "Liềng Thị Khánh Vi",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"quá tải bài tập KTX\"",
+      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm",
+      "source": "cloud",
+      "timestamp": 1792162522000
+    },
+    {
+      "clientTime": "21:33 16/10",
+      "studentName": "Nguyễn Dung Cúc",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Mình vừa làm sai hết phần hàm số, thấy nản quá\"",
+      "details": "Can thiệp tâm lý & Tư duy phát triển",
+      "source": "cloud",
+      "timestamp": 1792161229000
+    },
+    {
+      "clientTime": "21:14 16/10",
+      "studentName": "Lùng Thị Bảo Châu",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
+      "details": "Giảng lại bài học đơn giản để vá lỗ hổng kiến thức",
+      "source": "cloud",
+      "timestamp": 1792160086000
+    },
+    {
+      "clientTime": "21:08 16/10",
+      "studentName": "Tẩn Thị Thư",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"mất ngủ lo âu\"",
+      "details": "Xem Nan 05: Thư giãn ngủ ngon Body Scan",
+      "source": "cloud",
+      "timestamp": 1792159706000
+    },
+    {
+      "clientTime": "21:08 16/10",
+      "studentName": "Vương Trương Long",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
+      "details": "Xem Nan 13: Hộp cách ly 2 mét",
+      "source": "cloud",
+      "timestamp": 1792159685000
+    },
+    {
+      "clientTime": "20:25 16/10",
+      "studentName": "Phạm Yến Ly",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 14: Sức mạnh của từ \"CHƯA\"",
+      "details": "Tư duy phát triển: não bộ dày nơ-ron qua thử thách",
+      "source": "cloud",
+      "timestamp": 1792157145000
+    },
+    {
+      "clientTime": "19:54 16/10",
+      "studentName": "Lý Thị Quỳnh Như",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"mất ngủ lo âu\"",
+      "details": "Xem Nan 05: Thư giãn ngủ ngon Body Scan",
+      "source": "cloud",
+      "timestamp": 1792155252000
+    },
+    {
+      "clientTime": "19:38 16/10",
+      "studentName": "Chảo Mùi Ghến",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 14: Sức mạnh của từ \"CHƯA\"",
+      "details": "Tư duy phát triển: não bộ dày nơ-ron qua thử thách",
+      "source": "cloud",
+      "timestamp": 1792154334000
+    },
+    {
+      "clientTime": "19:33 16/10",
+      "studentName": "Lương Thị Nguyệt Ánh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "breathing",
+      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
+      "details": "Hạ nhiệt nhịp tim và cortisol sau giờ học căng thẳng",
+      "source": "cloud",
+      "timestamp": 1792154023000
+    },
+    {
+      "clientTime": "16:43 16/10",
+      "studentName": "Lù Seo Bớ",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
+      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
+      "source": "cloud",
+      "timestamp": 1792143798000
+    },
+    {
+      "clientTime": "16:28 16/10",
+      "studentName": "Cao Xuân Chung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Mình vừa làm sai hết phần hàm số, thấy nản quá\"",
+      "details": "Can thiệp tâm lý & Tư duy phát triển",
+      "source": "cloud",
+      "timestamp": 1792142900000
+    },
+    {
+      "clientTime": "12:06 16/10",
       "studentName": "vàng thị duyên",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "fan_card",
       "action": "Xem Nan 14: Sức mạnh của từ \"CHƯA\"",
       "details": "Tư duy phát triển: não bộ dày nơ-ron qua thử thách",
       "source": "cloud",
-      "timestamp": 1791953484000
+      "timestamp": 1792127181000
     },
     {
-      "clientTime": "11:48 14/10",
-      "studentName": "Chảo Mùi Ghến",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 07: Thước đo năng lượng học tập",
-      "details": "Nhận diện vạch pin tinh thần Xanh - Vàng - Đỏ",
-      "source": "cloud",
-      "timestamp": 1791953319000
-    },
-    {
-      "clientTime": "22:25 12/10",
-      "studentName": "Lương Thuý Anh",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
-      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
-      "source": "cloud",
-      "timestamp": 1791818728000
-    },
-    {
-      "clientTime": "22:20 12/10",
-      "studentName": "Quách Phạm Thảo Vân",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "breathing",
-      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
-      "details": "Thả lỏng đầu óc chuẩn bị ngủ ngon ở KTX",
-      "source": "cloud",
-      "timestamp": 1791818422000
-    },
-    {
-      "clientTime": "22:19 12/10",
+      "clientTime": "22:25 14/10",
       "studentName": "Lùng Thị Bảo Châu",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "search",
-      "action": "Tìm kiếm: \"mất ngủ lo âu\"",
-      "details": "Xem Nan 05: Thư giãn ngủ ngon Body Scan",
-      "source": "cloud",
-      "timestamp": 1791818371000
-    },
-    {
-      "clientTime": "21:09 12/10",
-      "studentName": "Tẩn Tả Mẩy",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "timer",
-      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
-      "details": "Kích hoạt hiệu ứng Zeigarnik giải bài tập Lý",
-      "source": "cloud",
-      "timestamp": 1791814168000
-    },
-    {
-      "clientTime": "20:57 12/10",
-      "studentName": "Chảo Lương Chương",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Mình vừa làm sai hết phần hàm số, thấy nản quá\"",
-      "details": "Can thiệp tâm lý & Tư duy phát triển",
-      "source": "cloud",
-      "timestamp": 1791813472000
-    },
-    {
-      "clientTime": "20:51 12/10",
-      "studentName": "Lý Thị Quỳnh Như",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "chat",
-      "action": "Trò chuyện: \"Chỉ cho mình cách nhớ công thức Hóa học lâu với\"",
-      "details": "Phương pháp Active Recall & Spaced Repetition",
-      "source": "cloud",
-      "timestamp": 1791813101000
-    },
-    {
-      "clientTime": "20:42 12/10",
-      "studentName": "Nguyễn Ngọc Nghi",
-      "className": "12A2 (PTDTNT Lào Cai)",
-      "category": "fan_card",
-      "action": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
-      "details": "Vượt qua sức ỳ trì hoãn - 25 phút tập trung cao độ",
-      "source": "cloud",
-      "timestamp": 1791812550000
-    },
-    {
-      "clientTime": "19:57 12/10",
-      "studentName": "Lùng Thị Khuyên",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "chat",
       "action": "Trò chuyện: \"Làm sao để tập trung khi các bạn trong phòng KTX nói chuyện?\"",
       "details": "Chiến lược quản trị môi trường học tập SRL",
       "source": "cloud",
-      "timestamp": 1791809845000
+      "timestamp": 1791991545000
     },
     {
-      "clientTime": "17:16 12/10",
-      "studentName": "Trần Thị Thuỷ Tiên",
+      "clientTime": "22:21 14/10",
+      "studentName": "San mẩy",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "search",
-      "action": "Tìm kiếm: \"sức mạnh từ chưa\"",
-      "details": "Xem Nan 14: Tư duy phát triển Carol Dweck",
+      "action": "Tìm kiếm: \"điểm kém\"",
+      "details": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
       "source": "cloud",
-      "timestamp": 1791800171000
+      "timestamp": 1791991305000
     },
     {
-      "clientTime": "16:38 12/10",
-      "studentName": "Tẩn Thị Thư",
+      "clientTime": "21:17 14/10",
+      "studentName": "Vàng Thị Nhung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "timer",
+      "action": "Bật hẹn giờ 5 phút học tập (Tự điều chỉnh SRL)",
+      "details": "Phá tan sức ỳ trì hoãn bắt đầu giải đề Toán",
+      "source": "cloud",
+      "timestamp": 1791987429000
+    },
+    {
+      "clientTime": "21:13 14/10",
+      "studentName": "Lý Thị Quỳnh Như",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
+      "details": "3 bước tự tha thứ: Chánh niệm, Tính đồng loại và Lòng tự trắc ẩn",
+      "source": "cloud",
+      "timestamp": 1791987225000
+    },
+    {
+      "clientTime": "20:45 14/10",
+      "studentName": "Liềng Thị Khánh Vi",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
+      "details": "Vượt qua sức ỳ trì hoãn - 25 phút tập trung cao độ",
+      "source": "cloud",
+      "timestamp": 1791985554000
+    },
+    {
+      "clientTime": "20:45 14/10",
+      "studentName": "Hoàng Hiền Dịu",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
+      "details": "3 bước tự tha thứ: Chánh niệm, Tính đồng loại và Lòng tự trắc ẩn",
+      "source": "cloud",
+      "timestamp": 1791985545000
+    },
+    {
+      "clientTime": "20:39 14/10",
+      "studentName": "Triệu Thu Phượng",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "search",
-      "action": "Tìm kiếm: \"sức mạnh từ chưa\"",
-      "details": "Xem Nan 14: Tư duy phát triển Carol Dweck",
+      "action": "Tìm kiếm: \"quá tải bài tập KTX\"",
+      "details": "Xem Nan 03: Hộp sơ cứu xúc cảm",
       "source": "cloud",
-      "timestamp": 1791797912000
+      "timestamp": 1791985152000
     },
     {
-      "clientTime": "16:27 12/10",
-      "studentName": "Hiệu Vy",
+      "clientTime": "19:54 14/10",
+      "studentName": "Cao Xuân Chung",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "fan_card",
       "action": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
       "details": "Giảng lại bài học đơn giản để vá lỗ hổng kiến thức",
       "source": "cloud",
-      "timestamp": 1791797227000
+      "timestamp": 1791982449000
     },
     {
-      "clientTime": "12:11 12/10",
-      "studentName": "Vũ Văn Nam",
+      "clientTime": "19:37 14/10",
+      "studentName": "Trần Hoàng Thảo Nguyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
+      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
+      "source": "cloud",
+      "timestamp": 1791981473000
+    },
+    {
+      "clientTime": "19:37 14/10",
+      "studentName": "Lùng Chung Sinh",
       "className": "12A2 (PTDTNT Lào Cai)",
       "category": "search",
-      "action": "Tìm kiếm: \"tự ti so sánh bạn bè\"",
-      "details": "Xem Nan 04: Quy tắc tiến bộ 1% mỗi ngày",
+      "action": "Tìm kiếm: \"lười học trì hoãn\"",
+      "details": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
       "source": "cloud",
-      "timestamp": 1791781902000
+      "timestamp": 1791981428000
+    },
+    {
+      "clientTime": "19:28 14/10",
+      "studentName": "Trần Thị Thuỷ Tiên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 03: Khi quá tải bài vở ở trường KTX",
+      "details": "Kỹ thuật Thở 4-7-8 hạ nhiệt hệ thần kinh",
+      "source": "cloud",
+      "timestamp": 1791980914000
+    },
+    {
+      "clientTime": "19:09 14/10",
+      "studentName": "Phạm Văn Công",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
+      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
+      "source": "cloud",
+      "timestamp": 1791979761000
+    },
+    {
+      "clientTime": "17:51 14/10",
+      "studentName": "Lương Thị Nguyệt Ánh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"điểm kém\"",
+      "details": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
+      "source": "cloud",
+      "timestamp": 1791975096000
+    },
+    {
+      "clientTime": "16:52 14/10",
+      "studentName": "Hiệu Vy",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "breathing",
+      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
+      "details": "Hạ nhiệt nhịp tim và cortisol sau giờ học căng thẳng",
+      "source": "cloud",
+      "timestamp": 1791971541000
+    },
+    {
+      "clientTime": "16:47 14/10",
+      "studentName": "Thào Thị Dung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "breathing",
+      "action": "Hoàn thành bài tập Thở 4-7-8 (Hạ nhiệt cảm xúc)",
+      "details": "Hạ nhiệt nhịp tim và cortisol sau giờ học căng thẳng",
+      "source": "cloud",
+      "timestamp": 1791971252000
+    },
+    {
+      "clientTime": "22:11 12/10",
+      "studentName": "Lù Seo Bớ",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
+      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
+      "source": "cloud",
+      "timestamp": 1791817912000
+    },
+    {
+      "clientTime": "21:23 12/10",
+      "studentName": "Lương Thị Nguyệt Ánh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "chat",
+      "action": "Trò chuyện: \"Mình vừa làm sai hết phần hàm số, thấy nản quá\"",
+      "details": "Can thiệp tâm lý & Tư duy phát triển",
+      "source": "cloud",
+      "timestamp": 1791815003000
+    },
+    {
+      "clientTime": "20:30 12/10",
+      "studentName": "Lý Thị Quỳnh Như",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
+      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
+      "source": "cloud",
+      "timestamp": 1791811822000
+    },
+    {
+      "clientTime": "20:28 12/10",
+      "studentName": "vàng thị duyên",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
+      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
+      "source": "cloud",
+      "timestamp": 1791811697000
+    },
+    {
+      "clientTime": "19:51 12/10",
+      "studentName": "Thào Thị Dung",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 14: Sức mạnh của từ \"CHƯA\"",
+      "details": "Tư duy phát triển: não bộ dày nơ-ron qua thử thách",
+      "source": "cloud",
+      "timestamp": 1791809479000
+    },
+    {
+      "clientTime": "17:44 12/10",
+      "studentName": "Giàng Anh Tuấn",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 02: Khi bị điểm kém / thi không như ý",
+      "details": "3 bước tự tha thứ: Chánh niệm, Tính đồng loại và Lòng tự trắc ẩn",
+      "source": "cloud",
+      "timestamp": 1791801876000
+    },
+    {
+      "clientTime": "17:16 12/10",
+      "studentName": "Tẩn Thị Thư",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"lười học trì hoãn\"",
+      "details": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1791800180000
+    },
+    {
+      "clientTime": "16:08 12/10",
+      "studentName": "Hoàng Thị Như Quỳnh",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"lười học trì hoãn\"",
+      "details": "Xem Nan 11: Quy tắc 5 Phút & Pomodoro",
+      "source": "cloud",
+      "timestamp": 1791796111000
+    },
+    {
+      "clientTime": "11:49 12/10",
+      "studentName": "Vương Trương Long",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "search",
+      "action": "Tìm kiếm: \"chống xao nhãng điện thoại\"",
+      "details": "Xem Nan 13: Hộp cách ly 2 mét",
+      "source": "cloud",
+      "timestamp": 1791780587000
+    },
+    {
+      "clientTime": "11:44 12/10",
+      "studentName": "Liềng Thị Khánh Vi",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 10: Kỹ thuật Feynman 2 phút",
+      "details": "Giảng lại bài học đơn giản để vá lỗ hổng kiến thức",
+      "source": "cloud",
+      "timestamp": 1791780271000
+    },
+    {
+      "clientTime": "11:39 12/10",
+      "studentName": "Chảo Mùi Ghến",
+      "className": "12A2 (PTDTNT Lào Cai)",
+      "category": "fan_card",
+      "action": "Xem Nan 05: Khi mất ngủ, trằn trọc lo âu ban đêm",
+      "details": "Quét cơ thể Body Scan 2 phút & xả lo lắng",
+      "source": "cloud",
+      "timestamp": 1791779973000
     }
   ],
   "total_students": 34,
-  "total_breathing": 75,
-  "total_timer": 131,
+  "total_breathing": 81,
+  "total_timer": 127,
   "total_journals": 12,
-  "total_activities": 195,
+  "total_activities": 262,
   "scenarios": {
-    "diemkem": 76,
-    "quatai": 92,
-    "trihoan": 80,
-    "baikho": 62
+    "diemkem": 91,
+    "quatai": 112,
+    "trihoan": 96,
+    "baikho": 79
   }
 };

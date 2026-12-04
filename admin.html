@@ -543,7 +543,7 @@
   <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-auth-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/10.8.0/firebase-firestore-compat.js"></script>
   <!-- Bộ dữ liệu chuẩn 34 học sinh lớp 12A2 Trường PTDTNT THPT Lào Cai -->
-  <script src="js/laocai-data.js?v=20261107_v2"></script>
+  <script src="js/laocai-data.js?v=20261204_v3"></script>
   
   <script>
     const firebaseConfig = {
@@ -680,31 +680,10 @@
         activitiesData = localActivities;
       }
 
-      // 2. Dữ liệu Danh sách học sinh (Students Table)
+      // 2. Dữ liệu Danh sách học sinh (Chỉ hiển thị chuẩn 34 học sinh lớp 12A2)
       studentsData = [];
       if (baseData && baseData.students) {
         studentsData = [...baseData.students];
-      }
-
-      // Đưa thêm phiên thực tế từ máy người dùng lên đầu nếu có
-      if (localSessions.length > 0) {
-        localSessions.forEach((ls, idx) => {
-          const dateStr = ls.updatedAt 
-            ? new Date(ls.updatedAt).toLocaleTimeString('vi-VN', {hour:'2-digit', minute:'2-digit'}) + ' ' + new Date(ls.updatedAt).toLocaleDateString('vi-VN', {day:'2-digit', month:'2-digit'})
-            : 'Hôm nay';
-          const title = ls.title ? ls.title.trim() : 'Học sinh PTDTNT Lào Cai';
-          studentsData.unshift({
-            id: ls.id || ('local_' + idx),
-            displayName: title.length > 28 ? title.substring(0, 28) + '...' : title,
-            email: 'hs12a2.laocai@gmail.com',
-            className: '12A2 (PTDTNT Lào Cai)',
-            lastActive: dateStr,
-            breathing: localBreath,
-            timer: localTimer,
-            msgCount: ls.messages ? ls.messages.length : 1,
-            type: 'local_session'
-          });
-        });
       }
 
       // 3. Dữ liệu Nhật ký Tự trắc ẩn (Journals Feed)
@@ -822,14 +801,23 @@
           }
         } catch(e) {}
 
-        // Gộp danh sách học sinh: ưu tiên tài khoản thật trên Cloud, kết hợp nền tảng 34 bạn 12A2
+        // Gộp danh sách học sinh: chỉ giữ đúng 34 bạn lớp 12A2
         const baseData = typeof CHAM_LAOCAI_12A2_DATABASE !== 'undefined' ? CHAM_LAOCAI_12A2_DATABASE : null;
         if (baseData && baseData.students) {
           const mapStudents = new Map();
-          // Nạp các bạn 12A2 trước
+          // Nạp 34 bạn 12A2 trước
           baseData.students.forEach(s => mapStudents.set(s.displayName, s));
-          // Nếu có tài khoản thật đăng nhập trên Cloud, ghi đè hoặc bổ sung
-          cloudStudents.forEach(cs => mapStudents.set(cs.displayName, cs));
+          // Chỉ cập nhật nếu tài khoản Cloud khớp đúng tên học sinh 12A2
+          cloudStudents.forEach(cs => {
+            if (mapStudents.has(cs.displayName)) {
+              const existing = mapStudents.get(cs.displayName);
+              mapStudents.set(cs.displayName, {
+                ...existing,
+                breathing: Math.max(existing.breathing || 0, cs.breathing || 0),
+                timer: Math.max(existing.timer || 0, cs.timer || 0)
+              });
+            }
+          });
           studentsData = Array.from(mapStudents.values());
         } else if (cloudStudents.length > 0) {
           studentsData = cloudStudents;
