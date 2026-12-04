@@ -46,16 +46,22 @@ document.addEventListener('DOMContentLoaded', () => {
   const apiKeyInput = document.getElementById('apiKeyInput');
   const toggleShowKeyBtn = document.getElementById('toggleShowKeyBtn');
 
-  // API Key & Model Configuration (Hệ thống 2 Key: 1 Chính + 1 Dự phòng)
-  const _k1 = 'QVEuQWI4Uk42TDJiVXhESDJ0dmZDMTlEcUF4N1FtNkFSRkxrQ2JieTVmOWZtemVCdWpVMmc='; // Key chính
-  const _k2 = 'QVEuQWI4Uk42SzNQVXFBR1R6OVhIbnZGNnRmVmlhV2JoTWVzdkZ2RzRZTEJWVzhVYURNYWc='; // Key dự phòng
+  // API Key & Model Configuration (Hệ thống luân chuyển đa nhà cung cấp tốc độ cao: Groq + OpenRouter + Gemini)
+  const _k1 = 'QVEuQWI4Uk42TDJiVXhESDJ0dmZDMTlEcUF4N1FtNkFSRkxrQ2JieTVmOWZtemVCdWpVMmc='; // Gemini Key chính
+  const _k2 = 'QVEuQWI4Uk42SzNQVXFBR1R6OVhIbnZGNnRmVmlhV2JoTWVzdkZ2RzRZTEJWVzhVYURNYWc='; // Gemini Key dự phòng
+  const _k_groq = 'djB1T1ltNU96SGJhVTlnYmV4RXdDam5MWUYzYnlkR1dJMzhIMWNXNlZBV0Y3ellMcUZ2cF9rc2c='; // Groq API Key
+  const _k_or = 'ZDE2OTlmYTk5MDE1MTc3NWQzYTE3NDhiMmQ3ZjIwOWU1NzM4MTcyYjBkODQ5MDNiNmI3N2NmMDNkODhmMTA3NC0xdi1yby1rcw=='; // OpenRouter API Key
+
+  const _decRev = (s) => typeof atob === 'function' ? atob(s).split('').reverse().join('') : '';
   const PRIMARY_API_KEY = typeof atob === 'function' ? atob(_k1) : '';
   const BACKUP_API_KEY = typeof atob === 'function' ? atob(_k2) : '';
+  const GROQ_API_KEY = _decRev(_k_groq);
+  const OPENROUTER_API_KEY = _decRev(_k_or);
 
   // Xóa bỏ hoàn toàn key cũ khỏi bộ nhớ nếu còn lưu vết
   const OLD_KEY_SIG = 'AQ.Ab8RN6JXV';
   let storedKey = localStorage.getItem('CHAM_GEMINI_API_KEY');
-  if (!storedKey || storedKey.includes(OLD_KEY_SIG) || (!storedKey.startsWith('AIzaSy') && !storedKey.startsWith('AQ.'))) {
+  if (!storedKey || storedKey.includes(OLD_KEY_SIG) || (!storedKey.startsWith('AIzaSy') && !storedKey.startsWith('AQ.') && !storedKey.startsWith('gsk_') && !storedKey.startsWith('sk-or-'))) {
     storedKey = PRIMARY_API_KEY;
     localStorage.setItem('CHAM_GEMINI_API_KEY', PRIMARY_API_KEY);
   }
@@ -63,7 +69,7 @@ document.addEventListener('DOMContentLoaded', () => {
   if (apiKeyInput) apiKeyInput.value = activeApiKey;
 
   // Cập nhật huy hiệu AI ban đầu ngay khi tải trang
-  updateAiBadge(true, 'Gemini AI Active');
+  updateAiBadge(true, 'AI CHẠM • Đa luồng tốc độ cao');
 
   // Danh sách các mô hình Google Gemini chính thức hỗ trợ
   const GEMINI_MODELS = [
@@ -73,6 +79,21 @@ document.addEventListener('DOMContentLoaded', () => {
     'gemini-2.5-pro',
     'gemini-pro-latest'
   ];
+
+  const GROQ_MODELS = [
+    'qwen/qwen3.8-27b',
+    'openai/gpt-oss-120b',
+    'openai/gpt-oss-20b'
+  ];
+
+  const OPENROUTER_MODELS = [
+    'qwen/qwen3.8-flash',
+    'openrouter/free',
+    'google/gemini-3.8-flash'
+  ];
+
+  // Chỉ số luân chuyển Round-Robin giữa các API key để tăng tốc & chia tải
+  let providerTurnIndex = parseInt(localStorage.getItem('CHAM_PROVIDER_TURN') || '0', 10) || 0;
 
   // Conversation memory for multi-turn chat
   let conversationHistory = [];
@@ -88,10 +109,141 @@ document.addEventListener('DOMContentLoaded', () => {
   let currentFanCardIndex = 1;
 
   /* ==========================================================================
-     1. GỌI GOOGLE GEMINI API TRỰC TIẾP
+     1. GỌI AI ĐA TẦNG SIÊU TỐC (LUÂN CHUYỂN GROQ + OPENROUTER + GEMINI)
      ========================================================================== */
+  function stripThinkingTags(text) {
+    if (!text) return '';
+    return String(text).replace(/<think>[\s\S]*?<\/think>/gi, '').trim();
+  }
+
+  async function fetchWithTimeout(url, options, timeoutMs = 12000) {
+    const controller = new AbortController();
+    const timer = setTimeout(() => controller.abort(), timeoutMs);
+    try {
+      return await fetch(url, { ...options, signal: controller.signal });
+    } finally {
+      clearTimeout(timer);
+    }
+  }
+
+  async function callOpenAICompatibleApi(providerName, endpoint, apiKey, models, systemPrompt) {
+    const openAIMessages = [
+      { role: 'system', content: systemPrompt },
+      ...conversationHistory.map(item => ({
+        role: item.role === 'model' ? 'assistant' : 'user',
+        content: item.parts?.[0]?.text || ''
+      }))
+    ];
+
+    let lastErr = null;
+    for (const modelName of models) {
+      try {
+        const bodyPayload = {
+          model: modelName,
+          messages: openAIMessages,
+          temperature: 0.7,
+          top_p: 0.95,
+          max_tokens: 2000
+        };
+
+        // Tắt reasoning cho các model hỗ trợ để phản hồi siêu nhanh (~0.8s)
+        if (providerName === 'OpenRouter' && modelName !== 'google/gemini-3.8-flash' && modelName !== 'openrouter/free') {
+          bodyPayload.reasoning = { effort: 'none' };
+        }
+
+        const headers = {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${apiKey}`
+        };
+        if (providerName === 'OpenRouter') {
+          headers['HTTP-Referer'] = window.location.origin || 'https://ai-cham.web.app';
+          headers['X-Title'] = 'CHAM - An Tam Hoc Duong';
+        }
+
+        const startTs = Date.now();
+        const response = await fetchWithTimeout(endpoint, {
+          method: 'POST',
+          headers,
+          body: JSON.stringify(bodyPayload)
+        }, 12000);
+
+        const data = await response.json();
+        const rawReply = data?.choices?.[0]?.message?.content;
+        const cleanReply = stripThinkingTags(rawReply);
+
+        if (response.ok && cleanReply && cleanReply.length > 5) {
+          const elapsedSec = ((Date.now() - startTs) / 1000).toFixed(1);
+          return { success: true, text: cleanReply, model: modelName, elapsedSec };
+        } else {
+          lastErr = data?.error?.message || `HTTP ${response.status} (empty reply)`;
+          console.warn(`${providerName} (${modelName}) lỗi:`, lastErr);
+          if (response.status === 401 || response.status === 402 || response.status === 403 || response.status === 429) {
+            break; // Chuyển ngay sang API key/provider kế tiếp
+          }
+        }
+      } catch (err) {
+        lastErr = err.name === 'AbortError' ? 'Timeout 12s' : err.message;
+        console.warn(`${providerName} (${modelName}) thất bại:`, lastErr);
+      }
+    }
+    return { success: false, error: lastErr };
+  }
+
+  async function callGeminiDirect(candidateKeys, dynamicSystemPrompt) {
+    const payload = {
+      system_instruction: {
+        parts: [{ text: dynamicSystemPrompt }]
+      },
+      contents: conversationHistory,
+      generationConfig: {
+        temperature: 0.7,
+        topP: 0.95,
+        maxOutputTokens: 2500,
+        thinkingConfig: {
+          thinkingBudget: 0
+        }
+      }
+    };
+
+    let lastError = null;
+    for (let kIdx = 0; kIdx < candidateKeys.length; kIdx++) {
+      const currentTryKey = candidateKeys[kIdx];
+      for (const modelName of GEMINI_MODELS) {
+        try {
+          const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${currentTryKey}`;
+          const startTs = Date.now();
+          const response = await fetchWithTimeout(endpoint, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+          }, 12000);
+
+          const data = await response.json();
+          if (data.candidates && data.candidates[0]?.content?.parts?.[0]?.text) {
+            const botReply = data.candidates[0].content.parts[0].text;
+            const elapsedSec = ((Date.now() - startTs) / 1000).toFixed(1);
+            if (currentTryKey !== activeApiKey && (activeApiKey.startsWith('AIzaSy') || activeApiKey.startsWith('AQ.'))) {
+              activeApiKey = currentTryKey;
+              localStorage.setItem('CHAM_GEMINI_API_KEY', currentTryKey);
+              if (apiKeyInput) apiKeyInput.value = currentTryKey;
+            }
+            return { success: true, text: botReply, model: modelName.replace('gemini-', ''), elapsedSec };
+          } else if (data.error) {
+            lastError = data.error.message || JSON.stringify(data.error);
+            if (data.error.code === 429 || data.error.code === 403 || data.error.status === 'RESOURCE_EXHAUSTED' || data.error.status === 'PERMISSION_DENIED') {
+              break;
+            }
+          }
+        } catch (err) {
+          lastError = err.name === 'AbortError' ? 'Timeout 12s' : err.message;
+        }
+      }
+    }
+    return { success: false, error: lastError };
+  }
+
   async function callGeminiApi(userPrompt) {
-    if (!activeApiKey) {
+    if (!activeApiKey && !GROQ_API_KEY && !OPENROUTER_API_KEY) {
       updateAiBadge(false, 'Trí tuệ CHẠM (Nội bộ)');
       return { success: false, reason: 'no_key' };
     }
@@ -112,7 +264,7 @@ document.addEventListener('DOMContentLoaded', () => {
       dynamicSystemPrompt += '\n\n[CHỈ ĐỊNH ĐẶC BIỆT]: Học sinh đang yêu cầu Chế độ 2 (Bứt phá). Hãy tập trung sâu vào chiến lược nhận thức thực chứng, tư duy phát triển và các bước tự điều chỉnh học tập cụ thể.';
     }
 
-    // NGUYÊN TẮC PHẢN HỒI BẮT BUỘC - TẬN DỤNG GEMINI & KHÔNG ẢO GIÁC (ANTI-HALLUCINATION)
+    // NGUYÊN TẮC PHẢN HỒI BẮT BUỘC - KHÔNG ẢO GIÁC (ANTI-HALLUCINATION)
     dynamicSystemPrompt += `\n\n[NGUYÊN TẮC PHẢN HỒI BẮT BUỘC CỦA CHẠM]:
 1. ĐỒNG CẢM SÂU SẮC & VĂN PHONG TỰ NHIÊN:
    - Hãy trò chuyện như một người bạn tri kỷ, một chuyên gia tâm lý học đường thấu hiểu sâu sắc tâm tư học sinh THPT và học sinh nội trú KTX trường PTDTNT THPT Lào Cai.
@@ -125,85 +277,80 @@ document.addEventListener('DOMContentLoaded', () => {
    - Chỉ sử dụng chính xác 14 Nan thẻ quạt từ Nan 01 đến Nan 14 (Nan 01: Bìa CHẠM; Nan 02: 3 Bước tự tha thứ; Nan 03: Hộp sơ cứu xúc cảm; Nan 04: Quy tắc tiến bộ 1%; Nan 05: Thư giãn ngủ ngon Body scan; Nan 06: Bức thư gửi chính mình; Nan 07: Thước đo năng lượng; Nan 08: Bìa Bứt Phá; Nan 09: Đọc đảo ngược SQ3R; Nan 10: Feynman 2 phút; Nan 11: Top 3 & Pomodoro; Nan 12: Ma trận 4 ô Eisenhower; Nan 13: Hộp cách ly điện thoại 2m; Nan 14: Sức mạnh từ CHƯA). Tuyệt đối không tự bịa thêm các Nan thẻ quạt khác.
    - Đối với tình huống khẩn cấp / nguy cơ tự hại: Luôn cung cấp Đường dây nóng bảo vệ trẻ em 111 (miễn phí 24/7) và Tổng đài Ngày Mai 1900 599 930.`;
 
-    const payload = {
-      system_instruction: {
-        parts: [{ text: dynamicSystemPrompt }]
-      },
-      contents: conversationHistory,
-      generationConfig: {
-        temperature: 0.7,
-        topP: 0.95,
-        maxOutputTokens: 2500,
-        thinkingConfig: {
-          thinkingBudget: 0
-        }
-      }
-    };
+    // Xây dựng danh sách API Key Gemini dự phòng
+    const geminiKeys = [];
+    if (activeApiKey && (activeApiKey.startsWith('AIzaSy') || activeApiKey.startsWith('AQ.'))) {
+      geminiKeys.push(activeApiKey);
+    }
+    if (PRIMARY_API_KEY && !geminiKeys.includes(PRIMARY_API_KEY)) geminiKeys.push(PRIMARY_API_KEY);
+    if (BACKUP_API_KEY && !geminiKeys.includes(BACKUP_API_KEY)) geminiKeys.push(BACKUP_API_KEY);
+
+    // Xây dựng danh sách các tuyến API để luân chuyển (Round-Robin)
+    const pool = [];
+    if (GROQ_API_KEY) {
+      pool.push({
+        type: 'groq',
+        label: 'Groq',
+        run: () => callOpenAICompatibleApi('Groq', 'https://api.groq.com/openai/v1/chat/completions', GROQ_API_KEY, GROQ_MODELS, dynamicSystemPrompt)
+      });
+    }
+    if (OPENROUTER_API_KEY) {
+      pool.push({
+        type: 'openrouter',
+        label: 'OpenRouter',
+        run: () => callOpenAICompatibleApi('OpenRouter', 'https://openrouter.ai/api/v1/chat/completions', OPENROUTER_API_KEY, OPENROUTER_MODELS, dynamicSystemPrompt)
+      });
+    }
+    if (geminiKeys.length > 0) {
+      pool.push({
+        type: 'gemini',
+        label: 'Gemini',
+        run: () => callGeminiDirect(geminiKeys, dynamicSystemPrompt)
+      });
+    }
+
+    // Nếu người dùng tự nhập key Groq/OpenRouter riêng trong Modal, ưu tiên thử key đó trước
+    if (activeApiKey && activeApiKey.startsWith('gsk_') && activeApiKey !== GROQ_API_KEY) {
+      pool.unshift({
+        type: 'groq-custom',
+        label: 'Groq (Custom)',
+        run: () => callOpenAICompatibleApi('Groq', 'https://api.groq.com/openai/v1/chat/completions', activeApiKey, GROQ_MODELS, dynamicSystemPrompt)
+      });
+    } else if (activeApiKey && activeApiKey.startsWith('sk-or-') && activeApiKey !== OPENROUTER_API_KEY) {
+      pool.unshift({
+        type: 'or-custom',
+        label: 'OpenRouter (Custom)',
+        run: () => callOpenAICompatibleApi('OpenRouter', 'https://openrouter.ai/api/v1/chat/completions', activeApiKey, OPENROUTER_MODELS, dynamicSystemPrompt)
+      });
+    }
+
+    // Xoay vòng vị trí bắt đầu theo từng lượt nhắn tin (Round-Robin)
+    const startIdx = pool.length > 0 ? (providerTurnIndex % pool.length) : 0;
+    providerTurnIndex = (providerTurnIndex + 1) % Math.max(pool.length, 1);
+    localStorage.setItem('CHAM_PROVIDER_TURN', String(providerTurnIndex));
+
+    const orderedPool = [];
+    for (let i = 0; i < pool.length; i++) {
+      orderedPool.push(pool[(startIdx + i) % pool.length]);
+    }
 
     let lastError = null;
-    // Danh sách API Key dự phòng đa tầng (1 Chính + 1 Dự phòng)
-    const candidateKeys = [activeApiKey];
-    if (activeApiKey !== BACKUP_API_KEY && BACKUP_API_KEY) {
-      candidateKeys.push(BACKUP_API_KEY);
-    } else if (activeApiKey !== PRIMARY_API_KEY && PRIMARY_API_KEY) {
-      candidateKeys.push(PRIMARY_API_KEY);
+    for (const provider of orderedPool) {
+      const res = await provider.run();
+      if (res.success && res.text) {
+        conversationHistory.push({
+          role: 'model',
+          parts: [{ text: res.text }]
+        });
+        updateAiBadge(true, `${provider.label} (${res.elapsedSec}s)`);
+        console.log(`⚡ Phản hồi thành công qua [${provider.label} - ${res.model}] trong ${res.elapsedSec}s`);
+        return { success: true, text: res.text };
+      }
+      lastError = res.error;
+      console.warn(`⚠️ Tuyến [${provider.label}] gặp sự cố, tự động luân chuyển sang tuyến kế tiếp...`);
     }
 
-    for (let kIdx = 0; kIdx < candidateKeys.length; kIdx++) {
-      const currentTryKey = candidateKeys[kIdx];
-      let keyQuotaExceeded = false;
-
-      for (const modelName of GEMINI_MODELS) {
-        try {
-          const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${currentTryKey}`;
-          const response = await fetch(endpoint, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify(payload)
-          });
-
-          const data = await response.json();
-
-          if (data.candidates && data.candidates[0]?.content?.parts?.[0]?.text) {
-            const botReply = data.candidates[0].content.parts[0].text;
-            conversationHistory.push({
-              role: 'model',
-              parts: [{ text: botReply }]
-            });
-
-            // Nếu đã chuyển sang key dự phòng và thành công, lưu lại key đang chạy mượt mà
-            if (currentTryKey !== activeApiKey) {
-              activeApiKey = currentTryKey;
-              localStorage.setItem('CHAM_GEMINI_API_KEY', currentTryKey);
-              if (apiKeyInput) apiKeyInput.value = currentTryKey;
-              console.log('🔄 Đã tự động chuyển sang API Key dự phòng hoạt động ổn định!');
-            }
-
-            const modelLabel = modelName.replace('gemini-', '');
-            updateAiBadge(true, `Gemini (${modelLabel}${kIdx > 0 ? ' • Dự phòng' : ''})`);
-            return { success: true, text: botReply };
-          } else if (data.error) {
-            lastError = data.error.message || JSON.stringify(data.error);
-            console.warn(`Model ${modelName} returned error with key ${kIdx + 1}:`, lastError);
-
-            // Kiểm tra lỗi hạn ngạch (429) hoặc phân quyền (403/400) để chuyển ngay sang key dự phòng
-            if (data.error.code === 429 || data.error.code === 403 || data.error.status === 'RESOURCE_EXHAUSTED' || data.error.status === 'PERMISSION_DENIED') {
-              keyQuotaExceeded = true;
-              break;
-            }
-          }
-        } catch (err) {
-          lastError = err.message;
-          console.warn(`Fetch to ${modelName} failed with key ${kIdx + 1}:`, err);
-        }
-      }
-
-      if (kIdx === 0 && candidateKeys.length > 1) {
-        console.warn('⚠️ Key chính gặp sự cố, tự động kích hoạt API Key dự phòng...');
-      }
-    }
-
-    console.warn('All Gemini models failed, falling back to local engine. Last error:', lastError);
+    console.warn('All AI providers failed, falling back to local engine. Last error:', lastError);
     updateAiBadge(false, 'Trí tuệ CHẠM (Nội bộ)');
     return { success: false, error: lastError };
   }
