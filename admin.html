@@ -571,6 +571,13 @@
     let journalsData = [];
     let activitiesData = [];
 
+    function normalizeClassName12(cls) {
+      if (!cls || /lớp\s*11|11a|10a/i.test(cls)) {
+        return 'Lớp 12A2 (Nội trú KTX)';
+      }
+      return cls;
+    }
+
     function escapeHtml(str) {
       if (!str) return '';
       return String(str)
@@ -858,7 +865,13 @@
           if (!actSnap.empty) {
             const cloudActivities = [];
             actSnap.forEach(ad => {
-              cloudActivities.push({ id: ad.id, ...ad.data(), source: 'cloud' });
+              const adData = ad.data();
+              cloudActivities.push({
+                id: ad.id,
+                ...adData,
+                className: normalizeClassName12(adData.className),
+                source: 'cloud'
+              });
             });
             const mapAct = new Map();
             cloudActivities.forEach(ca => mapAct.set(ca.id || (ca.action + '_' + ca.timestamp), ca));
@@ -964,7 +977,7 @@
             <td>
               <strong>${escapeHtml(item.studentName || 'Học sinh')}</strong>
               ${isLocal ? '<span style="font-size:9.5px; background:#DCFCE7; color:#15803D; padding:2px 5px; border-radius:4px; margin-left:4px; font-weight:700;">Trực tiếp</span>' : ''}
-              <br><small style="color:var(--text-muted);">${escapeHtml(item.className || 'PTDTNT Lào Cai')}</small>
+              <br><small style="color:var(--text-muted);">${escapeHtml(normalizeClassName12(item.className))}</small>
             </td>
             <td>${badgeHtml}</td>
             <td>
